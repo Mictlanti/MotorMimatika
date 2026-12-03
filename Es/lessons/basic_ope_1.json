@@ -194,15 +194,11 @@
     "results": [
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "5a" ] }
-            ]
+            "listRes": [ "5a" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "4x+y" ] }
-            ]
+            "listRes": [ "4x+y" ]
         },
         {
             "type": "button_exercise",
@@ -210,9 +206,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "5x" ] }
-            ]
+            "listRes": [ "5x" ]
         },
         {
             "type": "button_exercise",
@@ -220,21 +214,15 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "7x" ] }
-            ]
+            "listRes": [ "7x" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "2x+y" ] }
-            ]
+            "listRes": [ "2x+y" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "3x+y" ] }
-            ]
+            "listRes": [ "3x+y" ]
         }
     ]
 }
