@@ -116,6 +116,7 @@
                         },
                         {
                             "type": "large_example",
+                            "isMathText": false,
                             "text": "Resta los coeficientes y mantén la misma letra:"
                         },
                         {
@@ -145,7 +146,7 @@
                     "text": "Elige la opción correcta"
                 },
                 {
-                    "type": "body",
+                    "type": "equation_latex",
                     "text": "y - y =",
                     "isMathText": true
                 },
