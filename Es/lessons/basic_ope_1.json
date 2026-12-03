@@ -85,9 +85,8 @@
                     "text": "Elige la opción correcta"
                 },
                 {
-                    "type": "body",
-                    "text": "4c + 6c",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "4c + 6c"
                 },
                 {
                     "type": "button_exercise",
