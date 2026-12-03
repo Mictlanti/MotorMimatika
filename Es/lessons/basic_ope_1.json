@@ -28,10 +28,12 @@
                         },
                         {
                             "type": "large_example",
+                            "isMathText" : false,
                             "text": "- Ambos términos tienen la misma letra respectivamente."
                         },
                         {
                             "type": "large_example",
+                            "isMathText" : false,
                             "text": "- Se suman los coeficientes:"
                         },
                         {
@@ -44,6 +46,7 @@
                         },
                         {
                             "type": "large_example",
+                            "isMathText" : false,
                             "text": "Conserva las letras en la respuesta:"
                         },
                         {
