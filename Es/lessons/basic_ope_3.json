@@ -173,9 +173,7 @@
     "results": [
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "+3x", "3x" ] }
-            ]
+            "listRes": [ "+3x", "3x" ]
         },
         {
             "type": "card_drag_dynamic",
@@ -191,9 +189,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "3a+2b-c" ] }
-            ]
+            "listRes": [ "3a+2b-c" ]
         },
         {
             "type": "card_dynamic",
@@ -203,15 +199,11 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "-3x" ] }
-            ]
+            "listRes": [ "-3x" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "3b-3b-4", "-4", "0-4" ] }
-            ]
+            "listRes": [ "3b-3b-4", "-4", "0-4" ]
         },
         {
             "type": "card_dynamic",
@@ -221,9 +213,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "7t" ] }
-            ]
+            "listRes": [ "7t" ]
         }
     ]
 }
