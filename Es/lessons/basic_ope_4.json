@@ -204,15 +204,11 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "nm" ] }
-            ]
+            "listRes": [ "nm" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "-yx", "-xy" ] }
-            ]
+            "listRes": [ "-yx", "-xy" ]
         },
         {
             "type": "card_drag_dynamic",
@@ -222,15 +218,12 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "-mn", "-nm" ] }
+            "listRes": [ "-mn", "-nm" ] }
             ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "-4ab", "-4ba", "-ab4", "-a4b" ] }
-            ]
+            "listRes": [ "-4ab", "-4ba", "-ab4", "-a4b" ]
         },
         {
             "type": "card_drag_dynamic",
@@ -240,9 +233,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "2xyz", "2azy", "2zyx", "xyz2" ] }
-            ]
+            "listRes": [ "2xyz", "2azy", "2zyx", "xyz2" ]
         }
     ]
 }
