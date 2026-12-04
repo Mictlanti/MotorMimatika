@@ -8,9 +8,8 @@
                     "text": "¿Cuantas veces se multiplica la \"x\" en la expresión?"
                 },
                 {
-                    "type": "body",
-                    "text": "x^2 * x(x)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x^{2}\times x(x)"
                 },
                 {
                     "type": "button_exercise",
@@ -25,9 +24,8 @@
                     "text": "¿Cuantas veces se multiplica la \"x\" en la expresión?"
                 },
                 {
-                    "type": "body",
-                    "text": "a(a^3) * 3a",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "a(a^{3})\times 3a"
                 },
                 {
                     "type": "button_exercise",
@@ -43,8 +41,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "x^2 * x(x^2) * x",
-                    "isMathText": true
+                    "equation": "x^{2}\times x(x^{2}) * x"
                 },
                 {
                     "type": "button_exercise",
@@ -67,31 +64,33 @@
                         },
                         {
                             "type": "short_example",
-                            "text": "2) (-ab)^3=(-ab)(-ab)(-ab)= -a^3b^3"
+                            "text": "2) (-ab)^{3}=(-ab)(-ab)(-ab)= -a^{3}b^{3}"
                         },
                         {
                             "type": "large_example",
-                            "text": "(-ab)^2 = (-ab)(-ab) = a^2b^2"
+                            "text": "(-ab)^{2} = (-ab)(-ab) = a^{2}b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "Pasos:"
+                            "text": "Pasos:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplicar dos veces (-ab) es:"
+                            "text": "- Multiplicar dos veces (-ab) es:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "ab * ab = a^2b^2"
+                            "text": "ab\times ab = a^{2}b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- * - = +"
+                            "text": "- \times - = +"
                         },
                         {
                             "type": "large_example",
-                            "text": "... (-ab)(-ab) = +a^2b^2"
+                            "text": "... (-ab)(-ab) = +a^{2}b^{2}"
                         }
                     ]
                 },
@@ -100,9 +99,8 @@
                     "text": "Verdadero o falso"
                 },
                 {
-                    "type": "body",
-                    "text": "(-3a)^3 = (-3a)(-3a)(-3a) = 27a^3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-3a)^{3} = (-3a)(-3a)(-3a) = 27a^{3}"
                 },
                 {
                     "type": "button_exercise",
@@ -117,35 +115,37 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "1) (-ab)^2 = (-ab)(-ab) = a^2b^2"
+                            "text": "1) (-ab)^{2} = (-ab)(-ab) = a^{2}b^{2}"
                         },
                         {
                             "type": "short_example",
-                            "text": "1) (-ab)^3=(-ab)(-ab)(-ab)= -a^3b^3"
+                            "text": "1) (-ab)^{3}=(-ab)(-ab)(-ab)= -a^{3}b^{3}"
                         },
                         {
                             "type": "large_example",
-                            "text": "(-ab)^2 = (-ab)(-ab) = a^2b^2"
+                            "text": "(-ab)^{2} = (-ab)(-ab) = a^{2}b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "Pasos:"
+                            "text": "Pasos:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplicar dos veces (-ab) es:"
+                            "text": "- Multiplicar dos veces (-ab) es:",
+                            "isMathtext": false
                         },
                         {
                             "type": "large_example",
-                            "text": "ab * ab = a^2b^2"
+                            "text": "ab\times ab = a^{2}b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- * - = +"
+                            "text": "- \times - = +"
                         },
                         {
                             "type": "large_example",
-                            "text": "... (-ab)(-ab) = +a^2b^2"
+                            "text": "... (-ab)(-ab) = +a^{2}b^{2}"
                         }
                     ]
                 },
@@ -166,9 +166,8 @@
                     "text": "El resultado del ejercicio tiene como signo"
                 },
                 {
-                    "type": "body",
-                    "text": "(-a)^3 = (-a)(-a)(-a) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-a)^{3} = (-a)(-a)(-a) ="
                 },
                 {
                     "type": "button_exercise",
@@ -183,13 +182,12 @@
                     "text": "El resultado del ejercicio tiene como signo"
                 },
                 {
-                    "type": "body",
-                    "text": "(-a)^4 = (-a)(-a)(-a)(-a) = ",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-a)^{4} = (-a)(-a)(-a)(-a) = "
                 },
                 {
                     "type": "button_exercise",
-                    "text": ["positivo", "negativo"]
+                    "list": ["positivo", "negativo"]
                 }
             ]
         },
@@ -206,7 +204,7 @@
                 },
                 {
                     "type": "button_exercise",
-                    "text": ["positivo", "negativo"]
+                    "list": ["positivo", "negativo"]
                 }
             ]
         },
