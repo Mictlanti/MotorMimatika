@@ -62,7 +62,8 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["Verdadero", "Falso"]
+                    "list": ["Verdadero", "Falso"],
+                    "isMathText": false
                 }
             ]
         },
@@ -78,7 +79,8 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["Verdadero", "Falso"]
+                    "list": ["Verdadero", "Falso"],
+                    "isMathText": false
                 }
             ]
         },
