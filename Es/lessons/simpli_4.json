@@ -8,7 +8,7 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "x^{4}\\div x^{2} = \\frac{x\\times x\\times x\\times x\\times}{x\\times x\\times} = x\\times x\\times = x^{2}"
+                            "text": "x^{4}\\div x^{2} = \\frac{x\\times x\\times x\\times x}{x\\times x} = x\\times x = x^{2}"
                         },
                         {
                             "type": "large_example",
@@ -39,7 +39,7 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "x^{4}\\div x^{2} = \\frac{x\\times x\\times x\\times x\\times}{x\\times x\\times} = x\\times x\\times = x^{2}"
+                            "text": "x^{4}\\div x^{2} = \\frac{x\\times x\\times x\\times x}{x\\times x} = x\\times x = x^{2}"
                         },
                         {
                             "type": "large_example",
@@ -69,7 +69,7 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "x^{4}\\div x^{2} = \\frac{x\\times x\\times x\\times x\\times}{x\\times x\\times} = x\\times x\\times = x^{2}"
+                            "text": "x^{4}\\div x^{2} = \\frac{x\\times x\\times x\\times x}{x\\times x} = x\\times x = x^{2}"
                         },
                         {
                             "type": "large_example",
