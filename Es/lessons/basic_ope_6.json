@@ -145,11 +145,11 @@
             "blocks": [
                 {
                     "type": "title",
-                    "text": "OContesta correctamente"
+                    "text": "Contesta correctamente"
                 },
                 {
                     "type": "body",
-                    "text": "(Si lo deseas podrás escribir el procedimiento"
+                    "text": "(Si lo deseas podrás escribir el procedimiento)"
                 },
                 {
                     "type": "input_exercise",
