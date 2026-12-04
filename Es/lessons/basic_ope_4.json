@@ -65,6 +65,7 @@
                         },
                         {
                             "type": "large_example",
+                            "isMathText": false,
                             "text": "El orden de los factores no alteran el producto. Así, el producto \"ab\" puede escribirse como \"ba\"."
                         }
                     ]
@@ -106,6 +107,7 @@
                         },
                         {
                             "type": "large_example",
+                            "isMathText": false,
                             "text": "Signos iguales dan positivo (+); signos diferentes dan negativo (-)."
                         }
                     ]
