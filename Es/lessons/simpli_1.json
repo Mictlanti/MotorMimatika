@@ -13,16 +13,22 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- x^3 significa multiplicar x tres veces: x * x * x"
+                            "text": "x^3 = x * x * x"
                         },
                         {
                             "type": "large_example",
-                            "text": "- x^4 significa multiplicar x cuatro veces: x * x * x * x"
+                            "text": "- x^4 = x * x * x * x"
                         },
                         {
                             "type": "large_example",
-                            "text": "Al multiplicar ambos: x^3 * x^4 = x^7"
+                            "isMathText": false,
+                            "text": "Al multiplicar ambos: "
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "x^3 * x^4 = x^7"
                         }
+                        
                     ]
                 },
                 {
@@ -30,8 +36,8 @@
                     "text": "Resuelve lo siguiente"
                 },
                 {
-                    "type": "body",
-                    "text": "y^2 * y * y^2 =",
+                    "type": "equation_latex",
+                    "text": "y^{2}\times y\times y^{2} =",
                     "isMathText": true
                 },
                 {
@@ -41,7 +47,7 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["y", "0", "y^5", "x^5"]
+                    "list": ["y", "0", "y^{5}", "x^{5}"]
                 }
             ]
         },
@@ -53,7 +59,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "z^2 * z^3 * z^3 = z^8",
+                    "text": "z^{2}\times z^{3}\times z^{3}=z^{15}",
                     "isMathText": true
                 },
                 {
@@ -70,7 +76,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "a^5 * a * a^3 = a^7",
+                    "text": "a^{5}\times a\times a^{3} = a^{7}",
                     "isMathText": true
                 },
                 {
