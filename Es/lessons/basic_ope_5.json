@@ -20,10 +20,12 @@
                         },
                         {
                             "type": "large_example",
+                            "isMathText": false,
                             "text": "Propiedad distributiva"
                         },
                         {
                             "type": "large_example",
+                            "isMathText": false,
                             "text": "Multiplicamos el número c por cada término dentro del paréntesis"
                         },
                         {
@@ -36,6 +38,7 @@
                         },
                         {
                             "type": "large_example",
+                            "isMathText": false,
                             "text": "Así, el resultado es:"
                         },
                         {
@@ -106,33 +109,23 @@
      "results" : [
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "xz+yz", "yz+xz", "zx+zy" ] }
-            ]
+            "listRes": [ "xz+yz", "yz+xz", "zx+zy" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "mp+np", "pm+pn" ] }
-            ]
+            "listRes": [ "mp+np", "pm+pn" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "4xz+2yz", "4zx+2zy" ] }
-            ]
+            "listRes": ["4xz+2yz", "4zx+2zy" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "0" ] }
-            ]
+            "listRes": [ "0" ]
         },
          {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "0" ] }
-            ]
+            "listRes": [ "0" ]
         }
     ]
 }
