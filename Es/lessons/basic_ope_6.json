@@ -132,7 +132,7 @@
                 },
                 {
                     "type": "equation_latex",
-                    "text": "-(4a - 3) + (2a + 5) ="
+                    "equation": "-(4a - 3) + (2a + 5) ="
                 },
                 {
                     "type": "card_drag_dynamic",
