@@ -12,15 +12,15 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "1-- (2a)(2ab) = 4a^{2}b"
+                            "text": "1) (2a)(2ab) = 4a^{2}b"
                         },
                         {
                             "type": "short_example",
-                            "text": "2-- (2b^{2})(ab) = 2ab^{3}"
+                            "text": "2) (2b^{2})(ab) = 2ab^{3}"
                         },
                         {
                             "type": "large_example",
-                            "text": "1-- (2a)(2ab) = 4a^2b"
+                            "text": "1) (2a)(2ab) = 4a^2b"
                         },
                         {
                             "type": "large_example",
@@ -73,9 +73,8 @@
                     "text": "Ordena verticalmente los pasos que resuelven la ecuación"
                 },
                 {
-                    "type": "body",
-                    "text": "2(a\\times a)\\times 2(a^{2})^{2} =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "2(a\\times a)\\times 2(a^{2})^{2} ="
                 },
                 {
                     "type": "card_drag_dynamic",
@@ -134,7 +133,7 @@
                 },
                 {
                     "type": "equation_latex",
-                    "equation": "(a)\\times (a\times a)^{2}"
+                    "equation": "(a)\\times (a\\times a)^{2}"
                 },
                 {
                     "type": "card_drag_dynamic",
