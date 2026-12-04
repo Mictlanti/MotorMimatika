@@ -60,7 +60,7 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "1) (-ab)^2 = (-ab)(-ab) = a^2b^2"
+                            "text": "1) (-ab)^{2} = (-ab)(-ab) = a^{2}b^{2}"
                         },
                         {
                             "type": "short_example",
