@@ -120,6 +120,7 @@
                         },
                         {
                             "type": "large_example",
+                            "isMathText": false,
                             "text": "Regla 2: Si hay un - (negativo) delante del paréntesis, cambiamos el signo de cada cantidad dentro del paréntesis por su inverso."
                         }
                     ]
