@@ -7,13 +7,13 @@
                     "type": "card_example",
                     "content": [
                         {
-                            "type": "image_url",
-                            "dark_url": "https://raw.githubusercontent.com/Mictlanti/MotorMimatika/refs/heads/main/Images/dark/ejem_simplimonopoli_four_dark.png",
-                            "light_url": "https://raw.githubusercontent.com/Mictlanti/MotorMimatika/refs/heads/main/Images/light/ejem_simplimonopoli_four_light.png"
+                            "type": "short_example",
+                            "text": "x^{4}\\div x^{2} = \\frac{x\\times x\\times x\\times x\\times}{x\\times x\\times} = x\\times x\\times = x^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "Al dividir, se \"cancela\" la cantidad de x del numerador con la cantidad de x del denominador."
+                            "text": "Al dividir, se \"cancela\" la cantidad de x del numerador con la cantidad de x del denominador.",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -38,13 +38,13 @@
                     "type": "card_example",
                     "content": [
                         {
-                            "type": "image_url",
-                            "dark_url": "https://raw.githubusercontent.com/Mictlanti/MotorMimatika/refs/heads/main/Images/dark/ejem_simplimonopoli_four_dark.png",
-                            "light_url": "https://raw.githubusercontent.com/Mictlanti/MotorMimatika/refs/heads/main/Images/light/ejem_simplimonopoli_four_light.png"
+                            "type": "short_example",
+                            "text": "x^{4}\\div x^{2} = \\frac{x\\times x\\times x\\times x\\times}{x\\times x\\times} = x\\times x\\times = x^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "Al dividir, se \"cancela\" la cantidad de x de arriba con la cantidad de x de abajo."
+                            "text": "Al dividir, se \"cancela\" la cantidad de x del numerador con la cantidad de x del denominador.",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -53,9 +53,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "a^4 / a^3 =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "a^{4}\\div a^{3} ="
                 },
                 {
                     "type": "button_exercise",
@@ -69,13 +68,13 @@
                     "type": "card_example",
                     "content": [
                         {
-                            "type": "image_url",
-                            "dark_url": "https://raw.githubusercontent.com/Mictlanti/MotorMimatika/refs/heads/main/Images/dark/ejem_simplimonopoli_four_dark.png",
-                            "light_url": "https://raw.githubusercontent.com/Mictlanti/MotorMimatika/refs/heads/main/Images/light/ejem_simplimonopoli_four_light.png"
+                            "type": "short_example",
+                            "text": "x^{4}\\div x^{2} = \\frac{x\\times x\\times x\\times x\\times}{x\\times x\\times} = x\\times x\\times = x^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "Al dividir, se \"cancela\" la cantidad de x de arriba con la cantidad de x de abajo."
+                            "text": "Al dividir, se \"cancela\" la cantidad de x del numerador con la cantidad de x del denominador.",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -84,9 +83,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "a^6 / a =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "a^{6}\\div a ="
                 },
                 {
                     "type": "button_exercise",
@@ -101,9 +99,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "a^2 / a =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "a^{2}\\div a ="
                 },
                 {
                     "type": "button_exercise",
@@ -118,9 +115,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "a^9 / a^4 =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "a^{9}\\div a^{4} ="
                 },
                 {
                     "type": "button_exercise",
@@ -135,9 +131,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "a^5 / a^2 =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "a^{5}\\div a^{2} ="
                 },
                 {
                     "type": "button_exercise",
@@ -153,7 +148,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "(x^2)^2 / x^3 = "
+                    "text": "(x^{2})^{2}\\div x^{3} = "
                 }
             ]
         },
@@ -165,7 +160,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "(a^3 * a^2) / a^2 = "
+                    "text": "(a^{3}\\times a^{2})\\div a^{2} = "
                 }
             ]
         },
@@ -177,7 +172,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "(x^6 / x^2) * (x^2 / x) = "
+                    "text": "(x^{6}\\div x^{2})\\times (x^{2}\\times x) = "
                 }
             ]
         }
@@ -209,21 +204,15 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "x" ] }
-            ]
+            "listRes": ["x" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "a^3" ] }
-            ]
+            "listRes": [ "a^3" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "x^5" ] }
-            ]
+            "listRes": [ "x^5" ]
         }
     ]
 }
