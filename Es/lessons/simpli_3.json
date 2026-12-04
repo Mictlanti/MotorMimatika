@@ -12,15 +12,15 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "1) (2a)(2ab) = 4a^2b"
+                            "text": "1-- (2a)(2ab) = 4a^{2}b"
                         },
                         {
                             "type": "short_example",
-                            "text": "2) (2b^2)(ab) = 2ab^3"
+                            "text": "2-- (2b^{2})(ab) = 2ab^{3}"
                         },
                         {
                             "type": "large_example",
-                            "text": "1) (2a)(2ab) = 4a^2b"
+                            "text": "1-- (2a)(2ab) = 4a^2b"
                         },
                         {
                             "type": "large_example",
@@ -28,27 +28,30 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplicar los números:"
+                            "text": "- Multiplicar los números:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "2 * 2 = 4"
+                            "text": "2\\times 2 = 4"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplica las letras con la misma base:"
+                            "text": "- Multiplica las letras con la misma base:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "a * a = a^2"
+                            "text": "a\\times a = a^2"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Al final, multiplica b:"
+                            "text": "- Al final, multiplica b:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "4a^2b"
+                            "text": "4a^{2}b"
                         }
                     ]
                 },
@@ -70,7 +73,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "2(a * a) * 2(a^2)^2 =",
+                    "text": "2(a\\times a)\\times 2(a^{2})^{2} =",
                     "isMathText": true
                 },
                 {
@@ -100,9 +103,8 @@
                     "text": "Ordena verticalmente los pasos que resuelven la ecuación"
                 },
                 {
-                    "type": "body",
-                    "text": "x^2(x * x)(xy) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x^{2}(x\\times x)(xy) ="
                 },
                 {
                     "type": "card_drag_dynamic",
@@ -130,9 +132,8 @@
                     "text": "Ordena verticalmente los pasos que resuelven la ecuación"
                 },
                 {
-                    "type": "body",
-                    "text": "(a) * (a * a)^2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(a)\\times (a\times a)^{2}"
                 },
                 {
                     "type": "card_drag_dynamic",
@@ -149,7 +150,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "a(x)(xy)^2(ax) = "
+                    "text": "a(x)(xy)^{2}(ax) = "
                 }
             ]
         },
@@ -161,7 +162,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "m^2 * m^2 * m^3 = "
+                    "text": "m^{2}\\times m^{2}\\times m^{3} = "
                 }
             ]
         },
@@ -173,7 +174,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "(3a^2b)^3 = "
+                    "text": "(3a^{2}b)^{3} = "
                 }
             ]
         },
@@ -185,7 +186,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "[(ab)^3]^2 = "
+                    "text": "[(ab)^{3}]^{2} = "
                 }
             ]
         },
@@ -205,9 +206,7 @@
     "results": [
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "2a^2b^3c" ] }
-            ]
+            "listRes": ["2a^2b^3c" ]
         },
         {
             "type": "card_drag_dynamic",
@@ -235,27 +234,19 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "a^2x^4y^2", "x^4y^2a^2" ] }
-            ]
+            "listRes": ["a^2x^4y^2", "x^4y^2a^2" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "m^7" ] }
-            ]
+            "listRes": [ "m^7" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "27a^6b^3" ] }
-            ]
+            "listRes": [ "27a^6b^3" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "a^6b^6" ] }
-            ]
+            "listRes": [ "a^6b^6" ]
         },
         {
             "type": "card_dynamic",
