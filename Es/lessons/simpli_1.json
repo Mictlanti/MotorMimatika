@@ -13,11 +13,11 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "x^3 = x * x * x"
+                            "text": "x^{3} = x\times x\times x"
                         },
                         {
                             "type": "large_example",
-                            "text": "- x^4 = x * x * x * x"
+                            "text": "- x^{4} = x\times x\times x\times x"
                         },
                         {
                             "type": "large_example",
@@ -97,15 +97,20 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- x^3 significa multiplicar x tres veces: x * x * x"
+                            "text": "x^{3} = x\times x\times x"
                         },
                         {
                             "type": "large_example",
-                            "text": "- x^4 significa multiplicar x cuatro veces: x * x * x * x"
+                            "text": "- x^{4} = x\times x\times x\times x"
                         },
                         {
                             "type": "large_example",
-                            "text": "Al multiplicar ambos: x^3 * x^4 = x^7"
+                            "isMathText": false,
+                            "text": "Al multiplicar ambos: "
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "x^3 * x^4 = x^7"
                         }
                     ]
                 },
@@ -115,7 +120,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "x^2 * x^4 * x =",
+                    "text": "x^{2}\times x^{4}\times x =",
                     "isMathText": true
                 },
                 {
@@ -132,7 +137,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "b^3 * b^2 * b^3 =",
+                    "text": "b^{3}\times b^{2}\times b^{3} =",
                     "isMathText": true
                 },
                 {
@@ -149,7 +154,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "a^3 * a * b =",
+                    "text": "a^{3}\times a\times b =",
                     "isMathText": true
                 },
                 {
@@ -166,7 +171,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "x^2 * x(x) =",
+                    "text": "x^{2}\times x(x) =",
                     "isMathText": true
                 },
                 {
@@ -183,7 +188,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "a^2 * 2a =",
+                    "text": "a^{2}\times 2a =",
                     "isMathText": true
                 },
                 {
@@ -200,7 +205,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "a(a^3) * 3a =",
+                    "text": "a(a^{3})\times 3a =",
                     "isMathText": true
                 },
                 {
