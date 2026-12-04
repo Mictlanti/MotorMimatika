@@ -40,7 +40,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- Se aplica la propiedad distributiva:"
+                            "text": "- Se aplica la propiedad distributiva:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -52,7 +53,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "Se suman los resultados:"
+                            "text": "Se suman los resultados:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -62,16 +64,16 @@
                 },
                 {
                     "type": "body",
-                    "text": "Encuentra y corrige el paso incorrecto dentro de la solución de la expresión:"
+                    "text": "Encuentra el paso incorrecto dentro de la solución de la expresión:"
                 },
                 {
-                    "type": "body",
-                    "text": "(b - 1)(a - 1) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(b - 1)(a - 1) ="
                 },
                 {
-                    "type": "input_list",
-                    "labelText": ["b(a - 1) - (a - 1) =", "ba - b - a + 1 =", "ab + ab + 1 = 2ab + 1"]
+                    "type": "button_exercise",
+                    "list": ["b(a - 1) - (a - 1) =", "ba - b - a + 1 =", "ab + ab + 1 = 2ab + 1"],
+                    "isColumnExercise": true
                 }
             ]
         },
@@ -90,7 +92,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- Se aplica la propiedad distributiva:"
+                            "text": "- Se aplica la propiedad distributiva:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -102,7 +105,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "Se suman los resultados:"
+                            "text": "Se suman los resultados:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -112,7 +116,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "Encuentra y corrige el paso incorrecto dentro de la solución de la expresión:"
+                    "text": "Encuentra el paso incorrecto dentro de la solución de la expresión:"
                 },
                 {
                     "type": "body",
@@ -120,8 +124,9 @@
                     "isMathText": true
                 },
                 {
-                    "type": "input_list",
-                    "labelText": ["2a(x + 2y) - b(x + 2y)", "2ax + 4ay - bx - 2by"]
+                    "type": "button_exercise",
+                    "list": ["2a(x + 2y) + b(x + 2y)", "2ax + 4ay - bx - 2by"],
+                    "isColumnExercise": true
                 }
             ]
         },
@@ -140,7 +145,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- Se aplica la propiedad distributiva:"
+                            "text": "- Se aplica la propiedad distributiva:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -152,7 +158,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "Se suman los resultados:"
+                            "text": "Se suman los resultados:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -162,16 +169,16 @@
                 },
                 {
                     "type": "body",
-                    "text": "Encuentra y corrige el paso incorrecto dentro de la solución de la expresión:"
+                    "text": "Encuentra el paso incorrecto dentro de la solución de la expresión:"
                 },
                 {
-                    "type": "body",
-                    "text": "(x - 2y)(a - 3b) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x - 2y)(a - 3b) ="
                 },
                 {
-                    "type": "input_list",
-                    "labelText": ["a(x - 2y) - 3b(x - 2y)", "ax + 2ax - 2bx - 6by"]
+                    "type": "button_exercise",
+                    "list": ["a(x - 2y) - 3b(x - 2y)", "ax + 2ax - 2bx - 6by"],
+                    "isColumnExercise": true
                 }
             ]
         },
@@ -179,16 +186,16 @@
             "blocks": [
                 {
                     "type": "body",
-                    "text": "Encuentra y corrige el paso incorrecto dentro de la solución de la expresión:"
+                    "text": "Encuentra el paso incorrecto dentro de la solución de la expresión:"
                 },
                 {
-                    "type": "body",
-                    "text": "(a - b)(5x - 3y) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation_latex": "(a - b)(5x - 3y) ="
                 },
                 {
-                    "type": "input_list",
-                    "labelText": ["a(5x + 3y) + b(5x + 3y)", "5ax - 3ay - 5bx + 3by"]
+                    "type": "button_exercise",
+                    "list": ["a(5x + 3y) + b(5x + 3y)", "5ax - 3ay - 5bx + 3by"],
+                    "isColumnEercise": true
                 }
             ]
         }
@@ -196,40 +203,27 @@
     "results": {
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "2ac+2ad-bc+bd" ] }
-            ]
+            "listRes": [ "2ac+2ad-bc+bd" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "25ax-5bx-5ay+by", "25xa-5xb-5ya+yb" ] }
-            ]
+            "listRes": [ "25ax-5bx-5ay+by", "25xa-5xb-5ya+yb" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 2, "res": [ "ba-b-a+1", "-b-a+ba+1", "-a-b+ba+1", "-a+ab-b+1", "ab-b-a+1" ] }
-            ]
+            "listRes": [ "ba-b-a+1", "-b-a+ba+1", "-a-b+ba+1", "-a+ab-b+1", "ab-b-a+1" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "2a(x+2y)+b(x+2y)" ] },
-                { "id": 1, "res": [ "2ax+4ay+bx+2by" ] }
-            ]
+            "listRes": [ "2ax+4ay+bx+2by" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 1, "res": [ "ax-2ay-3bx+6by" ] }
-            ]
+            "listRes": [ "ax-2ay-3bx+6by" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "a(5x-3y)-b(5x-3y" ] }
-            ]
+            "listRes": ["a(5x-3y)-b(5x-3y" ]
         }
     }
 }
