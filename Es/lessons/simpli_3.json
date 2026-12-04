@@ -24,7 +24,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "Pasos:"
+                            "text": "Pasos:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
