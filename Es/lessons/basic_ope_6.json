@@ -40,14 +40,17 @@
                         },
                         {
                             "type": "large_example",
+                            "isMathText": false,
                             "text": "- Se eliminan paréntesis negativo cambiando los signos del segundo binomio."
                         },
                         {
                             "type": "large_example",
+                            "isMathText": false,
                             "text": "- Se agrupan términos semejantes: los que tienen \"x\" y los números"
                         },
                         {
                             "type": "large_example",
+                            "isMathText": false,
                             "text": "- Se hacen las operaciones"
                         },
                         {
@@ -77,7 +80,7 @@
                     "text": "Ordena verticalmente los pasos para simplificar la expresión"
                 },
                 {
-                    "type": "body",
+                    "type": "equation_latex",
                     "text": "(-3a + b) + (2a + b) ="
                 },
                 {
@@ -94,7 +97,7 @@
                     "text": "Ordena verticalmente los pasos para simplificar la expresión"
                 },
                 {
-                    "type": "body",
+                    "type": "equation_latex",
                     "text": "(4y - 2) - (2y + 3) ="
                 },
                 {
@@ -111,7 +114,7 @@
                     "text": "Ordena verticalmente los pasos para simplificar la expresión"
                 },
                 {
-                    "type": "body",
+                    "type": "equation_latex",
                     "text": "(3x - 2) - (2x - 8) ="
                 },
                 {
@@ -128,7 +131,7 @@
                     "text": "Ordena verticalmente los pasos para simplificar la expresión"
                 },
                 {
-                    "type": "body",
+                    "type": "equation_latex",
                     "text": "-(4a - 3) + (2a + 5) ="
                 },
                 {
@@ -158,11 +161,11 @@
             "blocks": [
                 {
                     "type": "title",
-                    "text": "OContesta correctamente"
+                    "text": "Contesta correctamente"
                 },
                 {
                     "type": "body",
-                    "text": "(Si lo deseas podrás escribir el procedimiento"
+                    "text": "(Si lo deseas podrás escribir el procedimiento)"
                 },
                 {
                     "type": "input_exercise",
@@ -174,11 +177,11 @@
             "blocks": [
                 {
                     "type": "title",
-                    "text": "OContesta correctamente"
+                    "text": "Contesta correctamente"
                 },
                 {
                     "type": "body",
-                    "text": "(Si lo deseas podrás escribir el procedimiento"
+                    "text": "(Si lo deseas podrás escribir el procedimiento)"
                 },
                 {
                     "type": "input_exercise",
@@ -190,11 +193,11 @@
             "blocks": [
                 {
                     "type": "title",
-                    "text": "OContesta correctamente"
+                    "text": "Contesta correctamente"
                 },
                 {
                     "type": "body",
-                    "text": "(Si lo deseas podrás escribir el procedimiento"
+                    "text": "(Si lo deseas podrás escribir el procedimiento)"
                 },
                 {
                     "type": "input_exercise",
@@ -206,9 +209,7 @@
     "result": [
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "x+5" ] }
-            ]
+            "listRes": [ "x+5" ]
         },
         {
             "type": "card_drag_dynamic",
@@ -236,27 +237,19 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "14a+7" ] }
-            ]
+            "listRes": ["14a+7" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "8x" ] }
-            ]
+            "listRes": [ "8x" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "x+y-z" ] }
-            ]
+            "listRes": [ "x+y-z" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "3ax" ] }
-            ]
+            "listRes": [ "3ax" ]
         }
     ]
 }
