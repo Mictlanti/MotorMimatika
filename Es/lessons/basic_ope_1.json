@@ -147,8 +147,7 @@
                 },
                 {
                     "type": "equation_latex",
-                    "text": "y - y =",
-                    "isMathText": true
+                    "text": "y - y ="
                 },
                 {
                     "type": "button_exercise",
