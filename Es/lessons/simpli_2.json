@@ -9,7 +9,7 @@
                 },
                 {
                     "type": "equation_latex",
-                    "equation": "x^{2}\times x(x)"
+                    "equation": "x^{2}\\times x(x)"
                 },
                 {
                     "type": "button_exercise",
@@ -25,7 +25,7 @@
                 },
                 {
                     "type": "equation_latex",
-                    "equation": "a(a^{3})\times 3a"
+                    "equation": "a(a^{3})\\times 3a"
                 },
                 {
                     "type": "button_exercise",
@@ -41,7 +41,7 @@
                 },
                 {
                     "type": "body",
-                    "equation": "x^{2}\times x(x^{2}) * x"
+                    "equation": "x^{2}\\times x(x^{2}) * x"
                 },
                 {
                     "type": "button_exercise",
@@ -82,11 +82,11 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "ab\times ab = a^{2}b^{2}"
+                            "text": "ab\\times ab = a^{2}b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- \times - = +"
+                            "text": "- \\times - = +"
                         },
                         {
                             "type": "large_example",
@@ -104,7 +104,8 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["Verdadero", "Falso"]
+                    "list": ["Verdadero", "Falso"],
+                    "isMathText": false
                 }
             ]
         },
@@ -137,11 +138,11 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "ab\times ab = a^{2}b^{2}"
+                            "text": "ab\\times ab = a^{2}b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- \times - = +"
+                            "text": "- \\times - = +"
                         },
                         {
                             "type": "large_example",
@@ -171,7 +172,8 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["positivo", "negativo"]
+                    "list": ["positivo", "negativo"],
+                    "isMathText": false
                 }
             ]
         },
@@ -187,7 +189,8 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["positivo", "negativo"]
+                    "list": ["positivo", "negativo"],
+                    "isMathText": false
                 }
             ]
         },
@@ -198,13 +201,14 @@
                     "text": "El resultado del ejercicio tiene como signo"
                 },
                 {
-                    "type": "body",
-                    "text": "(-a)^5 = ",
+                    "type": "equation_latex",
+                    "equation": "(-a)^5 = ",
                     "isMathText": true
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["positivo", "negativo"]
+                    "list": ["positivo", "negativo"],
+                    "isMathtext": false
                 }
             ]
         },
@@ -240,9 +244,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "4a^2b^2" ] }
-            ]
+            "listRes": [ "4a^2b^2" ]
         },
         {
             "type": "button_exercise",
@@ -258,9 +260,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "x^3y^3z^3" ] }
-            ]
+            "listRes": [ "x^3y^3z^3" ]
         }
     ]
 }
