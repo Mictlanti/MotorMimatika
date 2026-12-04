@@ -40,7 +40,7 @@
                     "text": "¿Cuantas veces se multiplica la \"x\" en la expresión?"
                 },
                 {
-                    "type": "body",
+                    "type": "equation_latex",
                     "equation": "x^{2}\\times x(x^{2}) * x"
                 },
                 {
@@ -202,8 +202,7 @@
                 },
                 {
                     "type": "equation_latex",
-                    "equation": "(-a)^5 = ",
-                    "isMathText": true
+                    "equation": "(-a)^{5} = "
                 },
                 {
                     "type": "button_exercise",
