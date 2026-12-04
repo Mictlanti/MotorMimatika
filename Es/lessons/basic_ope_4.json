@@ -220,8 +220,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [ "-mn", "-nm" ] }
-            ]
+            "listRes": [ "-mn", "-nm" ]
         },
         {
             "type": "user_input",
