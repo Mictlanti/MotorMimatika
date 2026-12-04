@@ -37,8 +37,7 @@
                 },
                 {
                     "type": "equation_latex",
-                    "text": "y^{2}\times y\times y^{2} =",
-                    "isMathText": true
+                    "equation": "y^{2}\times y\times y^{2} ="
                 },
                 {
                     "type": "image_exercise",
@@ -58,9 +57,8 @@
                     "text": "Verdadero o falso"
                 },
                 {
-                    "type": "body",
-                    "text": "z^{2}\times z^{3}\times z^{3}=z^{15}",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "z^{2}\times z^{3}\times z^{3}=z^{15}"
                 },
                 {
                     "type": "button_exercise",
@@ -75,9 +73,8 @@
                     "text": "Verdadero o falso"
                 },
                 {
-                    "type": "body",
-                    "text": "a^{5}\times a\times a^{3} = a^{7}",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "a^{5}\times a\times a^{3} = a^{7}"
                 },
                 {
                     "type": "button_exercise",
@@ -119,9 +116,8 @@
                     "text": "¿Cuántas veces se multiplica la \"x\"?"
                 },
                 {
-                    "type": "body",
-                    "text": "x^{2}\times x^{4}\times x =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x^{2}\times x^{4}\times x ="
                 },
                 {
                     "type": "button_exercise",
@@ -136,9 +132,8 @@
                     "text": "¿Cuántas veces se multiplica la \"b\"?"
                 },
                 {
-                    "type": "body",
-                    "text": "b^{3}\times b^{2}\times b^{3} =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "b^{3}\times b^{2}\times b^{3} ="
                 },
                 {
                     "type": "button_exercise",
@@ -153,9 +148,8 @@
                     "text": "¿Cuántas veces se multiplica la \"a\"?"
                 },
                 {
-                    "type": "body",
-                    "text": "a^{3}\times a\times b =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "a^{3}\times a\times b ="
                 },
                 {
                     "type": "button_exercise",
@@ -170,9 +164,8 @@
                     "text": "¿Cuántas veces se multiplica la \"x\"?"
                 },
                 {
-                    "type": "body",
-                    "text": "x^{2}\times x(x) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x^{2}\times x(x) ="
                 },
                 {
                     "type": "button_exercise",
@@ -187,9 +180,8 @@
                     "text": "¿Cuántas veces se multiplica la \"a\"?"
                 },
                 {
-                    "type": "body",
-                    "text": "a^{2}\times 2a =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "a^{2}\times 2a ="
                 },
                 {
                     "type": "button_exercise",
@@ -204,9 +196,8 @@
                     "text": "¿Cuántas veces se multiplica la \"a\"?"
                 },
                 {
-                    "type": "body",
-                    "text": "a(a^{3})\times 3a =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "a(a^{3})\times 3a ="
                 },
                 {
                     "type": "button_exercise",
