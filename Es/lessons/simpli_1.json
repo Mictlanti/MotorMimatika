@@ -13,11 +13,11 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "x^{3} = x\times x\times x"
+                            "text": "x^{3} = x\\times x\\times x"
                         },
                         {
                             "type": "large_example",
-                            "text": "- x^{4} = x\times x\times x\times x"
+                            "text": "- x^{4} = x \\times x \\times x\\times x"
                         },
                         {
                             "type": "large_example",
@@ -26,7 +26,7 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "x^3 * x^4 = x^7"
+                            "text": "x^{3}\\times x^{4} = x^{7}"
                         }
                         
                     ]
@@ -37,7 +37,7 @@
                 },
                 {
                     "type": "equation_latex",
-                    "equation": "y^{2}\times y\times y^{2} ="
+                    "equation": "y^{2}\\times y\\times y^{2} ="
                 },
                 {
                     "type": "image_exercise",
