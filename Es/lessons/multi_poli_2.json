@@ -190,7 +190,7 @@
                 },
                 {
                     "type": "equation_latex",
-                    "equation_latex": "(a - b)(5x - 3y) ="
+                    "equation": "(a - b)(5x - 3y) ="
                 },
                 {
                     "type": "button_exercise",
