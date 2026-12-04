@@ -12,11 +12,13 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "Un monomio es una expresión algebraica que tiene un solo término, donde las únicas operaciones entre variables son el producto y la potencia de exponentes naturales."
+                            "text": "Un monomio es una expresión algebraica que tiene un solo término, donde las únicas operaciones entre variables son el producto y la potencia de exponentes naturales.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "Ejemplo:"
+                            "text": "Ejemplo:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -24,15 +26,15 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "-5x^6"
+                            "text": "-5x^{6}"
                         },
                         {
                             "type": "large_example",
-                            "text": "2x^2y"
+                            "text": "2x^{2}y"
                         },
                         {
                             "type": "large_example",
-                            "text": "-20x^8y^3z^6"
+                            "text": "-20x^{8}y^{3}z^{6}"
                         }
                     ]
                 },
@@ -65,7 +67,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- Se aplica la propiedad distributiva:"
+                            "text": "- Se aplica la propiedad distributiva:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -77,7 +80,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "Se suman los resultados:"
+                            "text": "Se suman los resultados:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -110,7 +114,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- Se aplica la propiedad distributiva:"
+                            "text": "- Se aplica la propiedad distributiva:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -122,7 +127,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "Se suman los resultados:"
+                            "text": "Se suman los resultados:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -155,7 +161,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- Se aplica la propiedad distributiva:"
+                            "text": "- Se aplica la propiedad distributiva:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -167,7 +174,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "Se suman los resultados:"
+                            "text": "Se suman los resultados:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -192,13 +200,8 @@
                     "text": "Completa el ejercicio"
                 },
                 {
-                    "type": "body",
-                    "text": "(a - b)(x + y) = a(x + y) - b(x + y)",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "(a - b)(x + y) = a(x + y) - b(x + y)"
                 }
             ]
         },
@@ -209,9 +212,8 @@
                     "text": "Completa la multiplicación de polinomios"
                 },
                 {
-                    "type": "body",
-                    "text": "(a + b)(c + d)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(a + b)(c + d)"
                 },
                 {
                     "type": "card_dynamic",
@@ -226,8 +228,8 @@
                     "text": "Completa la multiplicación de polinomios"
                 },
                 {
-                    "type": "body",
-                    "text": "(2a + b)(c + 2d)"
+                    "type": "equation_latex",
+                    "equation": "(2a + b)(c + 2d)"
                 },
                 {
                     "type": "card_dynamic",
@@ -243,27 +245,19 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "ax-ay", "-ay+ax" ] }
-            ]
+            "listRes": ["ax-ay", "-ay+ax" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "bx-by", "-by+bx" ] }
-            ]
+            "listRes": [ "bx-by", "-by+bx" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "ax-ay+bx-by", "bx-by+ax-ay" ] }
-            ]
+            "listRes": [ "ax-ay+bx-by", "bx-by+ax-ay" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "ax+ay-bx-by" ] }
-            ]
+            "listRes": [ "ax+ay-bx-by" ]
         },
         {
             "type": "card_dynamic",
