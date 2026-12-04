@@ -41,7 +41,7 @@
                 },
                 {
                     "type": "equation_latex",
-                    "equation": "x^{2}\\times x(x^{2}) * x"
+                    "equation": "x^{2}\\times x(x^{2})\\times x"
                 },
                 {
                     "type": "button_exercise",
@@ -64,11 +64,11 @@
                         },
                         {
                             "type": "short_example",
-                            "text": "2) (-ab)^{3}=(-ab)(-ab)(-ab)= -a^{3}b^{3}"
+                            "text": "1) (-ab)^{3}=(-ab)(-ab)(-ab)"
                         },
                         {
-                            "type": "large_example",
-                            "text": "(-ab)^{2} = (-ab)(-ab) = a^{2}b^{2}"
+                            "type": "short_example",
+                            "text": "= -a^{3}b^{3}"
                         },
                         {
                             "type": "large_example",
@@ -86,11 +86,11 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- \\times - = +"
+                            "text": "(-)(-) = +"
                         },
                         {
                             "type": "large_example",
-                            "text": "... (-ab)(-ab) = +a^{2}b^{2}"
+                            "text": "(-ab)(-ab) = +a^{2}b^{2}"
                         }
                     ]
                 },
@@ -120,7 +120,11 @@
                         },
                         {
                             "type": "short_example",
-                            "text": "1) (-ab)^{3}=(-ab)(-ab)(-ab)= -a^{3}b^{3}"
+                            "text": "1) (-ab)^{3}=(-ab)(-ab)(-ab)"
+                        },
+                        {
+                            "type": "short_example",
+                            "text": "= -a^{3}b^{3}"
                         },
                         {
                             "type": "large_example",
