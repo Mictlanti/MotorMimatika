@@ -28,6 +28,7 @@
                         },
                         {
                             "type": "large_example",
+                            "isMathText": false,
                             "text": "Regla 1: Cuando un número o variable tiene un + delante del paréntesis, simplemente eliminamos los paréntesis."
                         }
                     ]
