@@ -110,7 +110,7 @@
                     "text": "Escribe el proceso en los recuadros."
                 },
                 {
-                    "type": "equation",
+                    "type": "equation_latex",
                     "equation": "(3x + 4y)(x + 3y) ="
                 },
                 {
@@ -232,7 +232,7 @@
                 },
                 {
                     "type": "equation_latex",
-                    "text": "m(2m - n + 5) - 7(2m - n + 5) ="
+                    "equation": "m(2m - n + 5) - 7(2m - n + 5) ="
                 },
                 {
                     "type": "input_exercise",
