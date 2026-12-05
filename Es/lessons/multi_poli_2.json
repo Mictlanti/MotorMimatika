@@ -200,8 +200,8 @@
             ]
         }
     ],
-    "results": {
-        {
+    "results": [
+    {
             "type": "user_input",
             "listRes": [ "2ac+2ad-bc+bd" ]
         },
@@ -225,5 +225,6 @@
             "type": "user_input",
             "listRes": ["a(5x-3y)-b(5x-3y" ]
         }
-    }
+    
+    ]
 }
