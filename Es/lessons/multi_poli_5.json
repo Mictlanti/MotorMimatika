@@ -8,18 +8,12 @@
                     "text": "Completa la operación"
                 },
                 {
-                    "type": "body",
-                    "text": "(x^2 - 2x)(2x^2 + 2x - 1)",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "=2x^4 + 2x^3 - x^2 - 4x^3 - 4x^2 + 2x",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x^2 - 2x)(2x^2 + 2x - 1)"
                 },
                 {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "= 2x^4 + 2x^3 - x^2 - 4x^3 - 4x^2 + 2x"
                 }
             ]
         },
@@ -27,16 +21,15 @@
             "blocks": [
                 {
                     "type": "title",
-                    "text": "Selecciona la(s) opción con el error y corrige."
+                    "text": "Selecciona la opción con el error."
                 },
                 {
-                    "type": "body",
-                    "text": "(x + 1)(x + 1)(x + 1) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x + 1)(x + 1)(x + 1) ="
                 },
                 {
-                    "type": "input_list",
-                    "labelText": ["(x + 1)(x^2 + 2x + 1)", "x(x^2+2x+1) + (x^2+2x+1)", "x^3 + x^2 + x + x^2 + 2x + 1", "x^3 + 3x^2 + 3x + 1"]
+                    "type": "button_exercise",
+                    "list": ["(x + 1)(x^2 + 2x + 1)", "x(x^2+2x+1) + (x^2+2x+1)", "x^3 + x^2 + x + x^2 + 2x + 1", "x^3 + 3x^2 + 3x + 1"]
                 }
             ]
         },
@@ -44,16 +37,15 @@
             "blocks": [
                 {
                     "type": "title",
-                    "text": "Selecciona la(s) opción con el error y corrige."
+                    "text": "Selecciona la opción con el error."
                 },
                 {
-                    "type": "body",
-                    "text": "(x + 3)(x + 3)(x + 3) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x + 3)(x + 3)(x + 3) ="
                 },
                 {
-                    "type": "input_list",
-                    "labelText": ["x(x + 3)(x + 9 + 6)", "x(x^2+6x+9) + 3(x^2+6x+9)", "x^3 + 6x^2 + 9x + 3x^2 + 18x + 27", "x^3 + 9x^2 + 27x + 27"]
+                    "type": "button_exercise",
+                    "list": ["x(x + 3)(x + 9 + 6)", "x(x^2+6x+9) + 3(x^2+6x+9)", "x^3 + 6x^2 + 9x + 3x^2 + 18x + 27", "x^3 + 9x^2 + 27x + 27"]
                 }
             ]
         },
@@ -61,16 +53,15 @@
             "blocks": [
                 {
                     "type": "title",
-                    "text": "Selecciona la(s) opción con el error y corrige."
+                    "text": "Selecciona la opción con el error."
                 },
                 {
-                    "type": "body",
-                    "text": "(x + 1)(x + 2)(x + 3) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x + 1)(x + 2)(x + 3) ="
                 },
                 {
-                    "type": "input_list",
-                    "labelText": ["(x^2 + 3x + 2)(x + 3)", "x(x^2 + 3x + 2) + 3(x^2 + 3x + 2)", "x^3 + 2x + x^2 + 9x + 6", "x^3 + 6x^2 + 11x + 6"]
+                    "type": "button_exercise",
+                    "list": ["(x^2 + 3x + 2)(x + 3)", "x(x^2 + 3x + 2) + 3(x^2 + 3x + 2)", "x^3 + 2x + x^2 + 9x + 6", "x^3 + 6x^2 + 11x + 6"]
                 }
             ]
         }
@@ -78,27 +69,19 @@
     "results": [
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "2x^4-2x^3-5x^2+2x" ] }
-            ]
+            "listRes": [ "2x^4-2x^3-5x^2+2x" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 2, "res": [ "x^3+2x^2+x+x^2+2x+1" ] }
-            ]
+            "listRes": [ "x^3+2x^2+x+x^2+2x+1" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "(x+3)(x^2+6x+9)", "(x+3)(x(x+3)+3(x+3))", "(x^2+6x+9)(x+3)" ] }
-            ]
+            "listRes": [ "(x+3)(x^2+6x+9)", "(x+3)(x(x+3)+3(x+3))", "(x^2+6x+9)(x+3)" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 2, "res": [ "x^3+3x^2+2x+3x^2+9x+6" ] }
-            ]
+            "listRes": [ "x^3+3x^2+2x+3x^2+9x+6" ]
         }
     ]
 }
