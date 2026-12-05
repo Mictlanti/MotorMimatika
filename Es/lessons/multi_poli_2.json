@@ -119,9 +119,8 @@
                     "text": "Encuentra el paso incorrecto dentro de la solución de la expresión:"
                 },
                 {
-                    "type": "body",
-                    "text": "(2a + b)(x + 2y) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(2a + b)(x + 2y) ="
                 },
                 {
                     "type": "button_exercise",
@@ -195,7 +194,7 @@
                 {
                     "type": "button_exercise",
                     "list": ["a(5x + 3y) + b(5x + 3y)", "5ax - 3ay - 5bx + 3by"],
-                    "isColumnEercise": true
+                    "isColumnExercise": true
                 }
             ]
         }
@@ -210,21 +209,20 @@
             "listRes": [ "25ax-5bx-5ay+by", "25xa-5xb-5ya+yb" ]
         },
         {
-            "type": "user_input",
-            "listRes": [ "ba-b-a+1", "-b-a+ba+1", "-a-b+ba+1", "-a+ab-b+1", "ab-b-a+1" ]
+            "type": "button_exercise",
+            "indexCorrect": 3
         },
         {
-            "type": "user_input",
-            "listRes": [ "2ax+4ay+bx+2by" ]
+            "type": "button_exercise",
+            "indexCorrect": 2
         },
         {
-            "type": "user_input",
-            "listRes": [ "ax-2ay-3bx+6by" ]
+            "type": "button_exercise",
+            "indexCorrect": 2
         },
         {
-            "type": "user_input",
-            "listRes": ["a(5x-3y)-b(5x-3y" ]
+            "type": "button_exercise",
+            "indexCorrect": 1
         }
-    
     ]
 }
