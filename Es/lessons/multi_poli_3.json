@@ -16,7 +16,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- Se aplica la propiedad distributiva:"
+                            "text": "- Se aplica la propiedad distributiva:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -28,7 +29,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "Se suman los resultados:"
+                            "text": "Se suman los resultados:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -41,9 +43,8 @@
                     "text": "¿Cuál de las opciones es el resultado de la multiplicación?"
                 },
                 {
-                    "type": "body",
-                    "text": "(x - y)(x + a) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x - y)(x + a) ="
                 },
                 {
                     "type": "button_exercise",
@@ -66,7 +67,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "- Se aplica la propiedad distributiva:"
+                            "text": "- Se aplica la propiedad distributiva:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -78,7 +80,8 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "Se suman los resultados:"
+                            "text": "Se suman los resultados:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
@@ -91,9 +94,8 @@
                     "text": "¿Cuál de las opciones es el resultado de la multiplicación?"
                 },
                 {
-                    "type": "body",
-                    "text": "(a - x)(b - x) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(a - x)(b - x) ="
                 },
                 {
                     "type": "button_exercise",
@@ -108,17 +110,12 @@
                     "text": "Escribe el proceso en los recuadros."
                 },
                 {
-                    "type": "body",
-                    "text": "(3x + 4y)(x + 3y) =",
-                    "isMathText": true
+                    "type": "equation",
+                    "equation": "(3x + 4y)(x + 3y) ="
                 },
                 {
-                    "type": "body",
-                    "text": "Guíate de los ejemplos"
-                },
-                {
-                    "type": "input_list",
-                    "labelText": ["Ej. x(x + b) + x(y + b)", "Ej. x^2 + bx + xy + bx", "Ej. x^2 + 2bx + xy"]
+                    "type": "input_exercise",
+                    "text": ["(3x + 4y)(x + 3y) ="]
                 }
             ]
         },
@@ -129,17 +126,12 @@
                     "text": "Escribe el proceso en los recuadros."
                 },
                 {
-                    "type": "body",
-                    "text": "(2x - y)(x + 2y) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(2x - y)(x + 2y) ="
                 },
                 {
-                    "type": "body",
-                    "text": "Guíate de los ejemplos"
-                },
-                {
-                    "type": "input_list",
-                    "labelText": ["Ej. x(x + b) + x(y + b)", "Ej. x^2 + bx + xy + bx", "Ej. x^2 + 2bx + xy"]
+                    "type": "input_exercise",
+                    "text": ["(2x - y)(x + 2y) ="]
                 }
             ]
         },
@@ -150,28 +142,25 @@
                     "text": "Verdadero o falso"
                 },
                 {
-                    "type": "body",
-                    "text": "(x + 2)(x^2 + 2x + 2) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x + 2)(x^2 + 2x + 2) ="
                 },
                 {
-                    "type": "body",
-                    "text": "x(x^2 + 2x + 2) + 2(x^2 + 2x + 2) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x(x^2 + 2x + 2) + 2(x^2 + 2x + 2) ="
                 },
                 {
-                    "type": "body",
-                    "text": "x^3+2x^2+2x+2x^2+4x+4 =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x^3+2x^2+2x+2x^2+4x+4 ="
                 },
                 {
-                    "type": "body",
-                    "text": "x^3 + 4x^2 + 6x + 4",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x^3 + 4x^2 + 6x + 4"
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["verdadero", "falso"]
+                    "list": ["verdadero", "falso"],
+                    "isMahtText": false
                 }
             ]
         },
@@ -182,28 +171,24 @@
                     "text": "Completa el proceso"
                 },
                 {
-                    "type": "body",
-                    "text": "(x - 2)(x - 4y + 12) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x - 2)(x - 4y + 12) ="
                 },
                 {
-                    "type": "body",
-                    "text": "= ¿?",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "= ¿?"
                 },
                 {
-                    "type": "body",
-                    "text": "= x^2 - 4x + 12x - 2x + 8y - 24",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "= x^2 - 4x + 12x - 2x + 8y - 24"
                 },
                 {
-                    "type": "body",
-                    "text": "x^2 + 6x + 8y - 24",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "= x^2 - 4x + 12x - 2x + 8y - 24"
                 },
                 {
                     "type": "input_exercise",
-                    "text": "Respuesta: "
+                    "text": "¿? = "
                 }
             ]
         },
@@ -214,28 +199,24 @@
                     "text": "Completa el proceso"
                 },
                 {
-                    "type": "body",
-                    "text": "(x^2 - 4x + 12)(x - 2) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x^2 - 4x + 12)(x - 2) ="
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "x(x^2-4x+12) - 2(x^2-4x+12) ="
                 },
                 {
                     "type": "body",
-                    "text": "x(x^2-4x+12) - 2(x^2-4x+12) =",
-                    "isMathText": true
+                    "text": "¿?"
                 },
                 {
-                    "type": "body",
-                    "text": "¿?",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "x^3 - 6x^2 + 20x - 24",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x^3 - 6x^2 + 20x - 24"
                 },
                 {
                     "type": "input_exercise",
-                    "text": "Respuesta: "
+                    "text": "¿? ="
                 }
             ]
         },
@@ -246,23 +227,16 @@
                     "text": "Completa el proceso"
                 },
                 {
-                    "type": "body",
-                    "text": "(m - 7)(2m - n + 5) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(m - 7)(2m - n + 5) ="
                 },
                 {
-                    "type": "body",
-                    "text": "m(2m - n + 5) - 7(2m - n + 5) =",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "2m^2 - mn + 5m - 14m + 7n + 35 =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "text": "m(2m - n + 5) - 7(2m - n + 5) ="
                 },
                 {
                     "type": "input_exercise",
-                    "text": "Respuesta: "
+                    "text": "2m^2 - mn + 5m - 14m + 7n + 35 ="
                 }
             ]
         }
@@ -278,19 +252,11 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "3x(x+3y)+4y(x+3y)", "x(3x+4y)+3y(3x+4y)" ] },
-                {"id": 1, "res": [ "3x^2+9xy+4xy+12y^2", "3x^2+4xy+9xy+12y^2" ] },
-                {"id": 2, "res": [ "3x^2+13xy+12y^2" ] }
-            ]
+            "listRes": [ "3x^2+13xy+12y^2" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "2x(x+2y)-y(x+2y)", "x(2x-y)+2y(2x-y)" ] },
-                {"id": 1, "res": [ "2x^2+4xy-xy-2y^2", "2x^2-xy+4xy-4y^2" ] },
-                {"id": 2, "res": [ "2x^2+3xy-2y^2" ] }
-            ]
+            "listRes": [ "2x^2+3xy-2y^2" ]
         },
         {
             "type": "button_exercise",
@@ -298,21 +264,15 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "x(x-4y+12)-2(x-4y+12)" ] }
-            ]
+            "listRes": [ "x(x-4y+12)-2(x-4y+12)" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "x^3-4x^2+12x-2x^2+8x-24", "x^3-4x^2+12x-2x^2+8x-24=" ] }
-            ]
+            "listRes": ["x^3-4x^2+12x-2x^2+8x-24", "x^3-4x^2+12x-2x^2+8x-24=" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "2m^2-mn-9m+7n+35", "2m^2-9m-mn+7n+35" ] }
-            ]
+            "listRes": [ "2m^2-mn-9m+7n+35", "2m^2-9m-mn+7n+35" ]
         }
     ]
 }
