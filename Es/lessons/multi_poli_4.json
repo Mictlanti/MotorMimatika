@@ -1,4 +1,4 @@
-{
+atio{
     "id_lesson": "multi_poli_4",
     "pages": [
         {
@@ -60,9 +60,9 @@
                     "text": "Ejemplo de desarrollo"
                 },
                 {
-                    "type": "body",
-                    "text": "x^2+y^2+x^3+xy = x^3+x^2+xy+y^2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x^2+y^2+x^3+xy = x^3+x^2+xy+y^2",
+                    "fontSize": 14
                 },
                 {
                     "type": "body",
@@ -85,19 +85,23 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "¿Por qué ordenar los términos de una expresión algebraica?"
+                            "text": "¿Por qué ordenar los términos de una expresión algebraica?",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Facilita la lectura y comprensión de la expresión."
+                            "text": "- Facilita la lectura y comprensión de la expresión.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Ayuda a identificar términos semejantes."
+                            "text": "- Ayuda a identificar términos semejantes.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Permite seguir un orden lógico: mayor grado del exponente al menor."
+                            "text": "- Permite seguir un orden lógico: mayor grado del exponente al menor.",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -106,9 +110,8 @@
                     "text": "Ordena el resultado con respecto a x"
                 },
                 {
-                    "type": "body",
-                    "text": "= 2x^3 - x^2 + 5xy - 14x^2 + 7xy - 10",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "= 2x^3 - x^2 + 5xy - 14x^2 + 7xy - 10"
                 },
                 {
                     "type": "input_exercise",
@@ -150,9 +153,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "2x^3-15x^2+12xy-10" ] }
-            ]
+            "listRes": ["2x^3-15x^2+12xy-10" ]
         }
     ]
 }
