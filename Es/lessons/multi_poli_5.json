@@ -29,6 +29,7 @@
                 },
                 {
                     "type": "button_exercise",
+                    "isColumnExercise": true,
                     "list": ["(x + 1)(x^2 + 2x + 1)", "x(x^2+2x+1) + (x^2+2x+1)", "x^3 + x^2 + x + x^2 + 2x + 1", "x^3 + 3x^2 + 3x + 1"]
                 }
             ]
@@ -45,6 +46,7 @@
                 },
                 {
                     "type": "button_exercise",
+                    "isColumnExercise": true,
                     "list": ["x(x + 3)(x + 9 + 6)", "x(x^2+6x+9) + 3(x^2+6x+9)", "x^3 + 6x^2 + 9x + 3x^2 + 18x + 27", "x^3 + 9x^2 + 27x + 27"]
                 }
             ]
@@ -61,6 +63,7 @@
                 },
                 {
                     "type": "button_exercise",
+                    "isColumnExercise": true,
                     "list": ["(x^2 + 3x + 2)(x + 3)", "x(x^2 + 3x + 2) + 3(x^2 + 3x + 2)", "x^3 + 2x + x^2 + 9x + 6", "x^3 + 6x^2 + 11x + 6"]
                 }
             ]
