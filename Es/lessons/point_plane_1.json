@@ -12,17 +12,16 @@
                     "text": "Es un conjunto de dos números que representan un orden:"
                 },
                 {
-                    "type": "body",
-                    "text": "(a ,b)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(a,b)"
                 },
                 {
                     "type": "body",
-                    "text": "- El primero \"a\", indica la posición en el eje horizontal (x) en un plano."
+                    "text": "- \"a\", indica la posición en el eje horizontal (x) en un plano."
                 },
                 {
                     "type": "body",
-                    "text": "- El segundo \"b\", indica la posición en el eje vertical (y) en un plano."
+                    "text": "- \"b\", indica la posición en el eje vertical (y) en un plano."
                 },
                 {
                     "type": "title",
@@ -45,9 +44,8 @@
                     "text": "Representado por el par ordenado:"
                 },
                 {
-                    "type": "body",
-                    "text": "(0, 0)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(0, 0)"
                 },
                 {
                     "type": "body",
@@ -71,9 +69,8 @@
                     "text": "El par ordenado "
                 },
                 {
-                    "type": "body",
-                    "text": "(2, 3)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(2, 3)"
                 },
                 {
                     "type": "body",
@@ -81,13 +78,11 @@
                 },
                 {
                     "type": "body",
-                    "text": "- Avanza dos pasos a la derecha (en x).",
-                    "isMathText": true
+                    "text": "- Avanza dos pasos a la derecha (en x)."
                 },
                 {
                     "type": "body",
-                    "text": "- Luego sube 3 pasos hacia arriba (en y)",
-                    "isMathText": true
+                    "text": "- Luego sube 3 pasos hacia arriba (en y)"
                 },
                 {
                     "type": "body",
@@ -107,9 +102,8 @@
                     "text": "¿Qué implica el siguiente par ordenado?"
                 },
                 {
-                    "type": "body",
-                    "text": "(4, 1)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(4, 1)"
                 },
                 {
                     "type": "body",
@@ -118,10 +112,11 @@
                 {
                     "type": "button_exercise",
                     "list": [
-                        "- x avanza 4 pasos a la derecha\n- y avanza 1 pasos hacia arriba",
-                        "- x avanza 1 pasos hacia arriba\n- y avanza 4 pasos a la derecha"
+                        "x avanza 4 pasos a la derecha\n- y avanza 1 pasos hacia arriba",
+                        "x avanza 1 pasos hacia arriba\n- y avanza 4 pasos a la derecha"
                     ],
-                    "isColumnExercise": true
+                    "isColumnExercise": true,
+                    "isMathText": false
                 }
             ]
         },
@@ -132,9 +127,8 @@
                     "text": "¿Qué implica el siguiente par ordenado?"
                 },
                 {
-                    "type": "body",
-                    "text": "(-1, 1)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-1, 1)"
                 },
                 {
                     "type": "body",
@@ -143,10 +137,11 @@
                 {
                     "type": "button_exercise",
                     "list": [
-                        "- x avanza 1 pasos a la izquierda\n- y avanza 1 pasos hacia arriba",
-                        "- x avanza 1 pasos hacia arriba\n- y avanza 1 pasos a la derecha"
+                        "x avanza 1 pasos a la izquierda\n- y avanza 1 pasos hacia arriba",
+                        "x avanza 1 pasos hacia arriba\n- y avanza 1 pasos a la derecha"
                     ],
-                    "isColumnExercise": true
+                    "isColumnExercise": true,
+                    "isMathText": false
                 }
             ]
         },
@@ -157,9 +152,8 @@
                     "text": "¿Qué implica el siguiente par ordenado?"
                 },
                 {
-                    "type": "body",
-                    "text": "(-1, -4)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-1, -4)"
                 },
                 {
                     "type": "body",
@@ -168,10 +162,11 @@
                 {
                     "type": "button_exercise",
                     "list": [
-                        "- x avanza 4 pasos a la izquierda\n- y avanza 1 pasos hacia arriba",
-                        "- x avanza 1 pasos a la izquierda\n- y avanza 4 hacia abajo"
+                        "x avanza 4 pasos a la izquierda\n- y avanza 1 pasos hacia arriba",
+                        "x avanza 1 pasos a la izquierda\n- y avanza 4 hacia abajo"
                     ],
-                    "isColumnExercise": true
+                    "isColumnExercise": true,
+                    "isMathText": false
                 }
             ]
         },
@@ -186,9 +181,8 @@
                     "text": "Del par ordenado:"
                 },
                 {
-                    "type": "body",
-                    "text": "(-3, 4)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-3, 4)"
                 },
                 {
                     "type": "body",
@@ -205,7 +199,8 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["verdadero", "falso"]
+                    "list": ["verdadero", "falso"],
+                    "isMathText": false
                 }
             ]
         },
@@ -222,6 +217,7 @@
                 {
                     "type": "button_exercise",
                     "list": ["horizontal", "vertical", "inclinada", "ninguna"],
+                    "isMathText": false
                 }
             ]
         },
@@ -236,9 +232,8 @@
                     "text": "Del par ordenado:"
                 },
                 {
-                    "type": "body",
-                    "text": "(1, -3)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(1, -3)"
                 },
                 {
                     "type": "body",
@@ -255,7 +250,8 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["verdadero", "falso"]
+                    "list": ["verdadero", "falso"],
+                    "isMathText": false
                 }
             ]
         }
