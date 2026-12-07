@@ -8,9 +8,8 @@
                     "text": "Verdadero o falso"
                 },
                 {
-                    "type": "body",
-                    "text": "3 < 4x + 7 <= 15",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "3 < 4x + 7 <= 15"
                 },
                 {
                     "type": "body",
@@ -19,7 +18,7 @@
                 {
                     "type": "linear_system",
                     "equationOne": "3 < 4x + 7",
-                    "equationTwo": "4x + 7 <= 15",
+                    "equationTwo": "4x + 7 \\leq 15",
                     "modeMath": true
                 },
                 {
@@ -27,38 +26,32 @@
                     "text": "Resolviendo 1:"
                 },
                 {
-                    "type": "body",
-                    "text": "3 < 4x + 7",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "3 < 4x + 7"
                 },
                 {
-                    "type": "body",
-                    "text": "-4 < 4x",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-4 < 4x"
                 },
                 {
-                    "type": "body",
-                    "text": "x > -1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x > -1"
                 },
                 {
                     "type": "body",
                     "text": "Resolviendo 2:"
                 },
                 {
-                    "type": "body",
-                    "text": "4x + 7 <= 15",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "4x + 7 \\leq 15"
+                },
+                {
+                    "type": "equation",
+                    "equation": "x \\leq 2"
                 },
                 {
                     "type": "body",
-                    "text": "x <= 2",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "... -1 < x <= 2",
-                    "isMathText": true
+                    "text": "\\therefore -1 < x \\leq 2"
                 },
                 {
                     "type": "body",
@@ -66,13 +59,11 @@
                 },
                 {
                     "type": "body",
-                    "text": "{ x | -1 < x <= 2 }",
-                    "isMathText": true
+                    "text": "{ x \\mid -1 < x \\leq 2 }"
                 },
                 {
-                    "type": "body",
-                    "text": "(-1, 2]",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-1, 2]"
                 },
                 {
                     "type": "rect_number",
@@ -85,6 +76,7 @@
                 {
                     "type": "button_exercise",
                     "list": ["verdadero", "falso"],
+                    "isMathText": false
                 }
             ]
         },
@@ -95,9 +87,8 @@
                     "text": "Paso 1. Separa las desigualdades:"
                 },
                 {
-                    "type": "body",
-                    "text": "-5 < 3x - 2 <= 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-5 < 3x - 2 \\leq 1"
                 },
                 {
                     "type": "linear_system",
@@ -111,7 +102,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": ""
+                    "text": "¿? = "
                 }
             ]
         },
@@ -122,14 +113,13 @@
                     "text": "Paso 2. Resolvemos para 1."
                 },
                 {
-                    "type": "body",
-                    "text": "-5 < 3x - 2 <= 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-5 < 3x - 2 \\leq 1"
                 },
                 {
                     "type": "linear_system",
-                    "equationOne": "-5 < 3x - 2   ..1",
-                    "equationTwo": "3x - 2 <= 1     ..2",
+                    "equationOne": "-5 < 3x - 2",
+                    "equationTwo": "3x - 2 \\leq 1",
                     "modeMath": true
                 },
                 {
@@ -137,12 +127,8 @@
                     "text": "Resolviendo para 1:"
                 },
                 {
-                    "type": "body",
-                    "text": "-5 < 3x - 2",
-                    "isMathText": true
-                },
-                {
-                    "type": "process_free",
+                    "type": "equation_latex",
+                    "equation": "-5 < 3x - 2"
                 },
                 {
                     "type": "input_exercise",
@@ -157,9 +143,8 @@
                     "text": "Paso 3. Resolvemos para 2."
                 },
                 {
-                    "type": "body",
-                    "text": "-5 < 3x - 2 <= 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-5 < 3x - 2 \\leq 1"
                 },
                 {
                     "type": "linear_system",
@@ -172,31 +157,20 @@
                     "text": "Resolviendo para 1:"
                 },
                 {
-                    "type": "body",
-                    "text": "-5 < 3x - 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-5 < 3x - 2"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "x > -1"
                 },
                 {
                     "type": "body",
-                    "text": "x > -1",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "Resolviendo para 2:",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "3x - 2 <= 1",
-                    "isMathText": true
-                },
-                {
-                    "type": "process_free",
+                    "text": "Resolviendo para 2:"
                 },
                 {
                     "type": "input_exercise",
-                    "text": ""
+                    "text": "3x - 2 \\leq 1"
                 }
             ]
         },
@@ -207,9 +181,8 @@
                     "text": "Representa el resultado en notación de conjunto."
                 },
                 {
-                    "type": "body",
-                    "text": "-5 < 3x - 2 <= 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-5 < 3x - 2 <= 1"
                 },
                 {
                     "type": "linear_system",
@@ -222,9 +195,8 @@
                     "text": "De 1:"
                 },
                 {
-                    "type": "body",
-                    "text": "x > -1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x > -1"
                 },
                 {
                     "type": "body",
@@ -232,14 +204,12 @@
                     "isMathText": true
                 },
                 {
-                    "type": "body",
-                    "text": "x <= 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x <= 1"
                 },
                 {
-                    "type": "body",
-                    "text": "... -1 < x <= 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "\\therefore -1 < x \\leq 1"
                 },
                 {
                     "type": "rect_number",
@@ -250,7 +220,21 @@
                     "isFillSnd": true
                 },
                 {
-                    "type": "process_free",
+                    "type": "input_exercise",
+                    "text": ""
+                }
+            ]
+        },
+        {
+            "blocks": [
+                {
+                    "type": "body",
+                    "text": "Representa en notación de intervalo la relación que hace verdadera la desigualdad."
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "2x - 4 \\leq x + 2 < 3x + 6",
+                    "fontSize": 15
                 },
                 {
                     "type": "input_exercise",
@@ -265,16 +249,8 @@
                     "text": "Representa en notación de intervalo la relación que hace verdadera la desigualdad."
                 },
                 {
-                    "type": "body",
-                    "text": "2x - 4 <= x + 2 < 3x + 6",
-                    "isMathText": true
-                },
-                {
-                    "type": "process_free"
-                },
-                {
                     "type": "input_exercise",
-                    "text": ""
+                    "text": "-x + 1 \\leq 3x - 5 < 2x + 7"
                 }
             ]
         },
@@ -285,36 +261,8 @@
                     "text": "Representa en notación de intervalo la relación que hace verdadera la desigualdad."
                 },
                 {
-                    "type": "body",
-                    "text": "-x + 1 <= 3x - 5 < 2x + 7",
-                    "isMathText": true
-                },
-                {
-                    "type": "process_free"
-                },
-                {
                     "type": "input_exercise",
-                    "text": ""
-                }
-            ]
-        },
-        {
-            "blocks": [
-                {
-                    "type": "body",
-                    "text": "Representa en notación de intervalo la relación que hace verdadera la desigualdad."
-                },
-                {
-                    "type": "body",
-                    "text": "4x - 3 <= 2x + 1 < 5x - 7",
-                    "isMathText": true
-                },
-                {
-                    "type": "process_free"
-                },
-                {
-                    "type": "input_exercise",
-                    "text": ""
+                    "text": "4x - 3 \\leq 2x + 1 < 5x - 7"
                 }
             ]
         }
@@ -326,44 +274,34 @@
         },
         {
             "type": "user_input",
+            "listRes": [ "3x-2<=1" ]
+        },
+        {
+            "type": "user_input",
+            "listRes": [ "x>-1" ]
+        },
+        {
+            "type": "user_input",
+            "listRes": [ "x<=1" ]
+        },
+        {
+            "type": "user_input",
+            "listRes": [ "{x\\mid -1<x\\leq 1}" ]
+        },
+        {
+            "type": "user_input",
+            "listRes": [ "{x\\mid -2<x\\leq 6}" ]
+        },
+        {
+            "type": "user_input",
             "listRes": [
-                {"id": 0, "res": [ "3x-2<=1" ] }
+                {"id": 0, "res": [ "{x\\mid \\frac{3}{2}\\leq x<12" ] }
             ]
         },
         {
             "type": "user_input",
             "listRes": [
-                {"id": 0, "res": [ "x>-1" ] }
-            ]
-        },
-        {
-            "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "x<=1" ] }
-            ]
-        },
-        {
-            "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "{x|-1<x<=1}" ] }
-            ]
-        },
-        {
-            "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "{x|-2<x<=6}" ] }
-            ]
-        },
-        {
-            "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "{x|3/2<=x<12" ] }
-            ]
-        },
-        {
-            "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "{x|8/3>x<=2}", "{x|2>=x<8/3}" ] }
+                {"id": 0, "res": [ "{x\\mid \\frac{8}{3}>x\\leq 2}", "{x\\mid 2\\geq x<\\frac{8}{3} }" ] }
             ]
         }
     ]
