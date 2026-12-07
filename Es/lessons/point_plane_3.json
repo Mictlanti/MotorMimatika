@@ -12,9 +12,8 @@
                     "text": "De la ecuación"
                 },
                 {
-                    "type": "body",
-                    "text": "y = 2x + 3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = 2x + 3"
                 },
                 {
                     "type": "body",
@@ -23,10 +22,6 @@
                 {
                     "type": "button_exercise",
                     "list": ["y = 0", "y = -3", "y = 5", "y = 9"]
-                },
-                {
-                    "type": "body",
-                    "text": "Pista: Reemplaza el valor de x (x = -3) en la ecuación."
                 }
             ]
         },
@@ -41,9 +36,8 @@
                     "text": "De la ecuación"
                 },
                 {
-                    "type": "body",
-                    "text": "y = x + 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = x + 2"
                 },
                 {
                     "type": "body",
@@ -62,9 +56,8 @@
                     "text": "De la ecuación"
                 },
                 {
-                    "type": "body",
-                    "text": "y = x + 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = x + 2"
                 },
                 {
                     "type": "body",
@@ -83,9 +76,8 @@
                     "text": "De la ecuación"
                 },
                 {
-                    "type": "body",
-                    "text": "y = x + 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = x + 2"
                 },
                 {
                     "type": "body",
@@ -108,23 +100,20 @@
                     "text": "De:"
                 },
                 {
-                    "type": "body",
-                    "text": "y = x + 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = x + 2"
                 },
                 {
                     "type": "body",
                     "text": "Hallando los pares ordenados:"
                 },
                 {
-                    "type": "body",
-                    "text": "A(-3, -1), B(-1, 1), C(0, 2)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "A(-3, -1), B(-1, 1), C(0, 2)"
                 },
                 {
-                    "type": "body",
-                    "text": "D(1, 3), E(3, 5)",
-                    "isMathText": true
+                    "type": "equation",
+                    "equation": "D(1, 3), E(3, 5)"
                 },
                 {
                     "type": "cartesian_plane",
@@ -133,7 +122,8 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["verdadero", "falso"]
+                    "list": ["verdadero", "falso"],
+                    "isMathText": false
                 }
             ]
         },
@@ -154,7 +144,8 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["Una línea recta", "Una curva", "Puntos sin conexión", "Un círculo"]
+                    "list": ["Una línea recta", "Una curva", "Puntos sin conexión", "Un círculo"],
+                    "isMathText": false
                 }
             ]
         }
