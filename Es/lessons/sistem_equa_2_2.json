@@ -39,7 +39,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "Despejando la variable \"y\" de 1:",
+                    "text": "Despejando la variable \"y\" de 1:"
                 },
                 {
                     "type": "input_exercise",
@@ -63,18 +63,16 @@
                     "text": "Despejando la variable \"y\" de 1:"
                 },
                 {
-                    "type": "body",
-                    "text": "y = -2x + 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = -2x + 1"
                 },
                 {
                     "type": "body",
                     "text": "Sustituyendo en 2:"
                 },
                 {
-                    "type": "body",
-                    "text": "5x + 3(-2x + 1) = 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "5x + 3(-2x + 1) = 1"
                 },
                 {
                     "type": "input_exercise",
@@ -98,37 +96,32 @@
                     "text": "Despejando la variable \"y\" de 1:"
                 },
                 {
-                    "type": "body",
-                    "text": "y = -2x + 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = -2x + 1"
                 },
                 {
                     "type": "body",
                     "text": "Sustituyendo en 2:"
                 },
                 {
-                    "type": "body",
-                    "text": "5x + 3(-2x + 1) = 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "5x + 3(-2x + 1) = 1"
                 },
                 {
-                    "type": "body",
-                    "text": "x = 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x = 1"
                 },
                 {
                     "type": "body",
                     "text": "Sustituyendo en 1:"
                 },
                 {
-                    "type": "body",
-                    "text": "2(1) + y = 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "2(1) + y = 1"
                 },
                 {
-                    "type": "body",
-                    "text": "y = -1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = -1"
                 },
                 {
                     "type": "input_exercise",
@@ -148,11 +141,8 @@
                     "equationTwo": "-2x + 3y = 7    ...2"
                 },
                 {
-                    "type": "process_free"
-                },
-                {
                     "type": "input_exercise",
-                    "text": "",
+                    "text": ""
                 }
             ]
         }
@@ -164,27 +154,19 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "-2x+1" ] }
-            ]
+            "listRes": [ "-2x+1" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "1" ] }
-            ]
+            "listRes": [ "1" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "(1,-1)" ] }
-            ]
+            "listRes": [ "(1,-1)" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "(1,3)" ] }
-            ]
+            "listRes": [ "(x,y)=(1,3)" ]
         }
     ]
 }
