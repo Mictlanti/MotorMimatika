@@ -14,16 +14,16 @@
                 },
                 {
                     "type": "body",
-                    "text": "De 1 + 2, ¿Cuál es el valor de la variable x?",
+                    "text": "De 1 + 2, ¿Cuál es el valor de la variable x?"
                 },
                 {
-                    "type": "body",
-                    "text": "(x - 5y) + (3x + 5y) = -11 + 7",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "fontSize": 15,
+                    "equation": "(x - 5y) + (3x + 5y) = -11 + 7"
                 },
                 {
                     "type": "input_exercise",
-                    "text": "x = ",
+                    "text": "x = "
                 }
             ]
         },
@@ -39,14 +39,13 @@
                     "equationTwo": "3x + 5y = 7    ...2"
                 },
                 {
-                    "type": "body",
-                    "text": "x - 5y + 3x + 5y = 7 - 11",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "fontSize": 15,
+                    "equation": "x - 5y + 3x + 5y = 7 - 11"
                 },
                 {
-                    "type": "body",
-                    "text": "x = - 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x = - 1"
                 },
                 {
                     "type": "body",
@@ -54,7 +53,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "y = ",
+                    "text": "y = "
                 }
             ]
         },
@@ -70,32 +69,29 @@
                     "equationTwo": "3x + 5y = 7    ...2"
                 },
                 {
-                    "type": "body",
-                    "text": "x - 5y + 3x + 5y = 7 - 11",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x - 5y + 3x + 5y = 7 - 11",
+                    "fontSize": 15
                 },
                 {
-                    "type": "body",
-                    "text": "x = - 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x = - 1"
                 },
                 {
                     "type": "body",
                     "text": "Sustituyendo en 1"
                 },
                 {
-                    "type": "body",
-                    "text": "(1) - 5y = -11",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(1) - 5y = -11"
                 },
                 {
-                    "type": "body",
-                    "text": "y = 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = 2"
                 },
                 {
                     "type": "input_exercise",
-                    "text": "(x, y) = ",
+                    "text": "(x, y) = "
                 }
             ]
         },
@@ -112,16 +108,16 @@
                 },
                 {
                     "type": "body",
-                    "text": "De 1 - 2, ¿Cuál es el valor de la variable y?",
+                    "text": "De 1 - 2, ¿Cuál es el valor de la variable y?"
                 },
                 {
-                    "type": "body",
-                    "text": "(-2x - 7y) - (-2x - 5y) = 25 + 19",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-2x - 7y) - (-2x - 5y) = 25 + 19",
+                    "fontSize": 15
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["y = -2", "y = -3"],
+                    "list": ["y = -2", "y = -3"]
                 }
             ]
         },
@@ -137,17 +133,16 @@
                     "equationTwo": "-2x - 5y = 19    ...2"
                 },
                 {
-                    "type": "body",
-                    "text": "y = -3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = -3"
                 },
                 {
                     "type": "body",
-                    "text": "Obtén x:",
+                    "text": "Obtén x:"
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["x = -2", "x = -3", "x = 1", "x = -4"],
+                    "list": ["x = -2", "x = -3", "x = 1", "x = -4"]
                 }
             ]
         },
@@ -167,22 +162,20 @@
                     "text": "De 1 - 2"
                 },
                 {
-                    "type": "body",
-                    "text": "y = -3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = -3"
                 },
                 {
                     "type": "body",
                     "text": "Sustituyendo y = -3"
                 },
                 {
-                    "type": "body",
-                    "text": "x = -2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x = -2"
                 },
                 {
                     "type": "input_exercise",
-                    "text": "(x, y) = ",
+                    "text": "(x, y) = "
                 }
             ]
         }
@@ -190,21 +183,15 @@
     "results": [
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "-1" ] }
-            ]
+            "listRes": [ "-1" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "2" ] }
-            ]
+            "listRes": [ "2" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "(-1,2)", "-1,2" ] }
-            ]
+            "listRes": [ "(-1,2)", "-1,2" ]
         },
         {
             "type": "button_exercise",
@@ -216,9 +203,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "(-2,-3)", "-2,-3" ] }
-            ]
+            "listRes": [ "(-2,-3)", "-2,-3" ]
         }
     ]
 }
