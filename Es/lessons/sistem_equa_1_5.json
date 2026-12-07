@@ -14,11 +14,11 @@
                 },
                 {
                     "type": "body",
-                    "text": "¿Cuál es el resultado de igualar los términos de \"y\" en ambos lados?",
+                    "text": "¿Cuál es el resultado de igualar los términos de \"y\" en ambos lados?"
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["x + 6 = x + 2/3", "2x + 3 = -x + 6", "x - 6 = 2x + 3", "ninguna"],
+                    "list": ["x + 6 = x +\\frac{2}{3}", "2x + 3 = -x + 6", "x - 6 = 2x + 3", "ninguna"],
                     "isColumnExercise": true
                 }
             ]
@@ -35,13 +35,8 @@
                     "equationTwo": "y = -x + 6    ...2"
                 },
                 {
-                    "type": "body",
-                    "text": "2x + 3 = -x + 6",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "",
+                    "text": "2x + 3 = -x + 6"
                 }
             ]
         },
@@ -57,23 +52,20 @@
                     "equationTwo": "y = -x + 6    ...2"
                 },
                 {
-                    "type": "body",
-                    "text": "2x + 3 = -x + 6",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "2x + 3 = -x + 6"
                 },
                 {
-                    "type": "body",
-                    "text": "x = 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x = 1"
                 },
                 {
                     "type": "body",
                     "text": "Sustituyendo en 1 o 2"
                 },
                 {
-                    "type": "body",
-                    "text": "y = 5",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = 5"
                 },
                 {
                     "type": "body",
@@ -81,7 +73,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "(x, y) = ",
+                    "text": "(x, y) = "
                 }
             ]
         },
@@ -96,10 +88,9 @@
                     "equationOne": "3x + y = 6   ...1",
                     "equationTwo": "2x - y = 4    ...2"
                 },
-                { "type": "process_free" },
                 {
                     "type": "input_exercise",
-                    "text": "",
+                    "text": ""
                 }
             ]
         }
@@ -111,21 +102,15 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "x=1" ] }
-            ]
+            "listRes": [ "x=1" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "(1,5)" ] }
-            ]
+            "listRes": [ "(1,5)" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "(2,0)" ] }
-            ]
+            "listRes": [ "(x,y)=(2,0)" ]
         }
     ]
 }
