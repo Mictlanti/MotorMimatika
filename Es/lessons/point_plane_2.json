@@ -59,9 +59,8 @@
                     "text": "Representa en la gráfica el par ordenado."
                 },
                 {
-                    "type": "body",
-                    "text": "A(-1, -2)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "A(-1, -2)"
                 },
                 {
                     "type": "cartesian_plane_dynamic",
@@ -76,9 +75,8 @@
                     "text": "Representa en la gráfica el par ordenado."
                 },
                 {
-                    "type": "body",
-                    "text": "A(0, 1)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "A(0, 1)"
                 },
                 {
                     "type": "cartesian_plane_dynamic",
@@ -93,9 +91,8 @@
                     "text": "Representa en la gráfica el par ordenado."
                 },
                 {
-                    "type": "body",
-                    "text": "A(1, 4)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "A(1, 4)"
                 },
                 {
                     "type": "cartesian_plane_dynamic",
@@ -110,9 +107,8 @@
                     "text": "Representa en la gráfica el par ordenado."
                 },
                 {
-                    "type": "body",
-                    "text": "A(0, -2), B(1, -1)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "A(0, -2), B(1, -1)"
                 },
                 {
                     "type": "cartesian_plane_dynamic",
@@ -127,9 +123,8 @@
                     "text": "Representa en la gráfica el par ordenado."
                 },
                 {
-                    "type": "body",
-                    "text": "A(-1, -1), B(2, 2), C(-2, 2)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "A(-1, -1), B(2, 2), C(-2, 2)"
                 },
                 {
                     "type": "cartesian_plane_dynamic",
@@ -144,14 +139,12 @@
                     "text": "Representa en la gráfica el par ordenado."
                 },
                 {
-                    "type": "body",
-                    "text": "A(-2, -4), B(-1, -2), C(0, 0)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "A(-2, -4), B(-1, -2), C(0, 0)"
                 },
                 {
-                    "type": "body",
-                    "text": "D(1, 2), E(2, 4)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "D(1, 2), E(2, 4)"
                 },
                 {
                     "type": "cartesian_plane_dynamic",
@@ -166,14 +159,12 @@
                     "text": "Representa en la gráfica el par ordenado."
                 },
                 {
-                    "type": "body",
-                    "text": "A(-4, 3), B(-2, -3), C(0, 3)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "A(-4, 3), B(-2, -3), C(0, 3)"
                 },
                 {
-                    "type": "body",
-                    "text": "D(2, -3), E(4, 3)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "D(2, -3), E(4, 3)"
                 },
                 {
                     "type": "cartesian_plane_dynamic",
