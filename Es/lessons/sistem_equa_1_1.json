@@ -9,7 +9,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "Un sistema de ecuaciones lineales con dos variables \"(x, y)\", puede expresarse como:",
+                    "text": "Un sistema de ecuaciones lineales con dos variables \"(x, y)\", puede expresarse como:"
                 },
                 {
                     "type": "linear_system",
@@ -18,11 +18,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "Consiste en hallar el punto en el que dos rectas se cruzan en un gráfico.",
-                },
-                {
-                    "type": "body",
-                    "text": "Durante las sesiones veremos distintas maneras de resolver un sistema de ecuaciones.",
+                    "text": "Consiste en hallar el punto en el que dos rectas se cruzan en un gráfico."
                 }
             ]
         },
@@ -39,46 +35,39 @@
                 },
                 {
                     "type": "body",
-                    "text": "De 1 - 2",
+                    "text": "De 1 - 2"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "(3x + 2y) - (5x + 2y) = 5 - 11"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "-2x = -6"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "x = \\frac{-6}{-2}"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "x = 3"
                 },
                 {
                     "type": "body",
-                    "text": "(3x + 2y) - (5x + 2y) = 5 - 11",
-                    "isMathText": true
+                    "text": "Sustituyendo x = 3 en 1"
                 },
                 {
-                    "type": "body",
-                    "text": "-2x = -6",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "3(3) + y = 5"
                 },
                 {
-                    "type": "body",
-                    "text": "x = -6/-2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = -2"
                 },
                 {
-                    "type": "body",
-                    "text": "x = 3",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "Sustituyendo x = 3 en 1",
-                },
-                {
-                    "type": "body",
-                    "text": "3(3) + y = 5",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "y = -2",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "...(x, y) = (3, -2)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x, y) = (3, -2)"
                 }
             ]
         },
@@ -95,7 +84,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "Del siguiente sistema, ¿a qué ecuación le corresponde ser la 2da ecuación?",
+                    "text": "Del siguiente sistema, ¿a qué ecuación le corresponde ser la 2da ecuación?"
                 },
                 {
                     "type": "linear_system",
@@ -124,13 +113,13 @@
                     "equationTwo": "2x - 3y = -4   ...2"
                 },
                 {
-                    "type": "title",
+                    "type": "body",
                     "text": "De 1 + 2"
                 },
                 {
-                    "type": "body",
-                    "text": "(5x + 3y) + (2x - 3y) = 11 - 4",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "fontSize": 15,
+                    "equatio": "(5x + 3y) + (2x - 3y) = 11 - 4"
                 },
                 {
                     "type": "button_exercise",
@@ -149,9 +138,8 @@
                     "text": "Ya que eliminamos una variable, podemos obtener el valor de la variable resultante."
                 },
                 {
-                    "type": "body",
-                    "text": "7x = 7",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "7x = 7"
                 },
                 {
                     "type": "button_exercise",
@@ -167,7 +155,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "Sustituye el valor obtenido en la ecuación 1 o 2.",
+                    "text": "Sustituye el valor obtenido en la ecuación 1 o 2."
                 },
                 {
                     "type": "linear_system",
@@ -176,7 +164,7 @@
                 },
                 {
                     "type": "title",
-                    "text": "Sustituyendo x = 1 en 1 o 2",
+                    "text": "Sustituyendo x = 1 en 1 o 2"
                 },
                 {
                     "type": "button_exercise",
@@ -192,7 +180,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "Finalmente, expresa el valor obtenido de x, y, como par ordenado",
+                    "text": "Finalmente, expresa el valor obtenido de (x, y) como par ordenado"
                 },
                 {
                     "type": "linear_system",
@@ -200,33 +188,25 @@
                     "equationTwo": "2x - 3y = -4   ...2"
                 },
                 {
-                    "type": "body",
-                    "text": "(5x + 3y) + (2x - 3y) = 11 - 4",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(5x + 3y) + (2x - 3y) = 11 - 4",
+                    "fontSize": 15
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "x = 1"
                 },
                 {
                     "type": "body",
-                    "text": "7x = 7",
-                    "isMathText": true
+                    "text": "Sustituyendo x = 1 en 1 o 2"
                 },
                 {
-                    "type": "body",
-                    "text": "x = 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "5(1) + 3y = 11"
                 },
                 {
-                    "type": "body",
-                    "text": "Sustituyendo x = 1 en 1 o 2",
-                },
-                {
-                    "type": "body",
-                    "text": "5(1) + 3y = 11",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "y = 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = 2"
                 },
                 {
                     "type": "button_exercise",
@@ -250,38 +230,32 @@
                     "text": "De 1 - 2"
                 },
                 {
-                    "type": "body",
-                    "text": "(-2x - y) - (-2x - 2y) = 6 - 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-2x - y) - (-2x - 2y) = 6 - 2"
+                },
+                {
+                    "type": "equation_latex",
+                    "text": "y = 4"
                 },
                 {
                     "type": "body",
-                    "text": "y = 4",
-                    "isMathText": true
+                    "text": "Sustituyendo y = 4 en 1"
                 },
                 {
-                    "type": "body",
-                    "text": "Sustituyendo y = 4 en 1",
+                    "type": "equation_latex",
+                    "equation": "-2x - (4) = 6"
                 },
                 {
-                    "type": "body",
-                    "text": "-2x - (4) = 6",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-2x = 10"
                 },
                 {
-                    "type": "body",
-                    "text": "-2x = 10",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x = 5"
                 },
                 {
-                    "type": "body",
-                    "text": "x = 5",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "...(x, y) = (5, 4)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x, y) = (5, 4)"
                 },
                 {
                     "type": "button_exercise",
@@ -293,15 +267,11 @@
     "results": [
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "" ] }
-            ]
+            "listRes": [ "" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "" ] }
-            ]
+            "listRes": [ "" ]
         },
         {
             "type": "button_exercise",
