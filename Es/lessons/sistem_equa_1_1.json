@@ -119,7 +119,7 @@
                 {
                     "type": "equation_latex",
                     "fontSize": 15,
-                    "equatio": "(5x + 3y) + (2x - 3y) = 11 - 4"
+                    "equation": "(5x + 3y) + (2x - 3y) = 11 - 4"
                 },
                 {
                     "type": "button_exercise",
