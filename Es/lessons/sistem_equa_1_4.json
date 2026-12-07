@@ -70,7 +70,7 @@
             "blocks": [
                 {
                     "type": "title",
-                    "text": "Paso 1. Despejan \"y\" de la ecuación 1."
+                    "text": "Paso 1. Despeja \"y\" de la ecuación 1."
                 },
                 {
                     "type": "linear_system",
