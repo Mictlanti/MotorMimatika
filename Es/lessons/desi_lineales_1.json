@@ -5,44 +5,62 @@
             "blocks": [
                 {
                     "type": "title",
-                    "text": "Símbolos:"
-                },
-                {
-                    "type": "body",
-                    "text": "< mayor que",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "> menor que",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "<= mayor o igual que",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": ">= menor o igual que",
-                    "isMathText": true
-                },
-                {
-                    "type": "title",
                     "text": "¿Cómo se lee la siguiente desigualdad?"
                 },
                 {
-                    "type": "body",
-                    "text": "x > 5",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x > 5"
                 },
                 {
                     "type": "button_exercise",
                     "list": [
                         "5 menor que x",
-                        "5 mayor que x",
+                        "5 mayor que x"
                     ],
-                    "isColumnExercise": true
+                    "isColumnExercise": true,
+                    "isMathText": false
+                }
+            ]
+        },
+        {
+            "blocks": [
+                {
+                    "type": "title",
+                    "text": "¿Cómo se lee la siguiente desigualdad?"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "x < 5"
+                },
+                {
+                    "type": "button_exercise",
+                    "list": [
+                        "5 menor que x",
+                        "5 mayor que x"
+                    ],
+                    "isColumnExercise": true,
+                    "isMathText": false
+                }
+            ]
+        },
+        {
+            "blocks": [
+                {
+                    "type": "title",
+                    "text": "¿Cómo se lee la siguiente desigualdad?"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "x\\leq 5"
+                },
+                {
+                    "type": "button_exercise",
+                    "list": [
+                        "x menor o  igual que 5",
+                        "x mayor o igual que 5"
+                    ],
+                    "isColumnExercise": true,
+                    "isMathText": false
                 }
             ]
         },
@@ -81,11 +99,13 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "Despeja la variable \"x\" como en cualquier ecuación."
+                            "text": "Despeja la variable \"x\" como en cualquier ecuación.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "En suma y resta, el signo de desigualdad no varía."
+                            "text": "En suma y resta, el signo de desigualdad no varía.",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -94,13 +114,8 @@
                     "text": "Contesta lo siguiente."
                 },
                 {
-                    "type": "body",
-                    "text": "x - 5 < 6",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "",
+                    "text": "x - 5 < 6"
                 }
             ]
         },
@@ -112,12 +127,12 @@
                 },
                 {
                     "type": "body",
-                    "text": "x + 4 >= 5",
+                    "text": "x + 4 > 5",
                     "isMathText": true
                 },
                 {
                     "type": "card_drag_dynamic",
-                    "list_cards": ["x >= 5 - 4", "x >= 1"],
+                    "list_cards": ["x > 5 - 4", "x > 1"],
                     "list_questions": [""]
                 }
             ]
@@ -130,12 +145,12 @@
                 },
                 {
                     "type": "body",
-                    "text": "x - 4 <= 6",
+                    "text": "x - 4 < 6",
                     "isMathText": true
                 },
                 {
                     "type": "card_drag_dynamic",
-                    "list_cards": ["x <= 10", "x <= 6 + 4"],
+                    "list_cards": ["x < 10", "x < 6 + 4"],
                     "list_questions": [""]
                 }
             ]
@@ -148,12 +163,12 @@
                 },
                 {
                     "type": "body",
-                    "text": "2x - 6 <= x",
+                    "text": "2x - 6 < x",
                     "isMathText": true
                 },
                 {
                     "type": "card_drag_dynamic",
-                    "list_cards": ["x <= 6", "2x - x <= 6"],
+                    "list_cards": ["x < 6", "2x - x < 6"],
                     "list_questions": [""]
                 }
             ]
@@ -162,32 +177,11 @@
             "blocks": [
                 {
                     "type": "title",
-                    "text": "Enlaza las cartas verticalmente según su resultado."
-                },
-                {
-                    "type": "card_drag_dynamic",
-                    "list_cards": ["x >= 5", "x >= 2", "x >= -3"],
-                    "list_questions": ["4x - 5 >= 3x", "7x + 18 >= x", "5x - 4 >= 3x"]
-                }
-            ]
-        },
-        {
-            "blocks": [
-                {
-                    "type": "title",
                     "text": "Contesta correctamente"
-                },
-                {
-                    "type": "body",
-                    "text": "5x - 4 > 3x",
-                    "isMathText": true
-                },
-                {
-                    "type": "process_free"
                 },
                 {
                     "type": "input_exercise",
-                    "text": "",
+                    "text": "5x - 4 > 3x"
                 }
             ]
         },
@@ -196,18 +190,10 @@
                 {
                     "type": "title",
                     "text": "Contesta correctamente"
-                },
-                {
-                    "type": "body",
-                    "text": "7x + 12 <= x",
-                    "isMathText": true
-                },
-                {
-                    "type": "process_free"
                 },
                 {
                     "type": "input_exercise",
-                    "text": "",
+                    "text": "7x + 12 \\geq x"
                 }
             ]
         },
@@ -218,9 +204,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "3x - 8 > x - 4",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "3x - 8 > x - 4"
                 },
                 {
                     "type": "button_exercise",
@@ -236,12 +221,12 @@
                 },
                 {
                     "type": "body",
-                    "text": "2x - 5 <= 9",
+                    "text": "2x - 5 \\leq 9",
                     "isMathText": true
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["x >= 2", "x <=7"]
+                    "list": ["x \\geq 2", "x \\leq 7"]
                 }
             ]
         }
@@ -252,10 +237,16 @@
             "indexCorrect": 1
         },
         {
+            "type": "button_exercise",
+            "indexCorrect": 2
+        },
+        {
+            "type": "button_exercise",
+            "indexCorrect": 1
+        },
+        {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "x<11", "11>x" ] }
-            ]
+            "listRes": [ "x<11", "11>x" ]
         },
         {
             "type": "card_drag_dynamic",
@@ -283,15 +274,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "x>2" ] }
-            ]
-        },
-        {
-            "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "x<=-2" ] }
-            ]
+            "listRes": [ "x\\leq-2" ]
         },
         {
             "type": "button_exercise",
