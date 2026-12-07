@@ -8,37 +8,33 @@
                     "text": "De la desigualdad:"
                 },
                 {
-                    "type": "body",
-                    "text": "-x > 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-x > 2"
                 },
                 {
-                    "type": "body",
-                    "text": "x < -2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x < -2"
                 },
                 {
                     "type": "body",
                     "text": "En notación de conjunto, se escribe así:"
                 },
                 {
-                    "type": "body",
-                    "text": "{ x | x < -2 }",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "{ x | x < -2 }"
                 },
                 {
                     "type": "body",
                     "text": "Se lee: el conjunto de todos los números x, tal que x es mayor que -2",
-                    "fontSize": 14,
+                    "fontSize": 14
                 },
                 {
                     "type": "body",
                     "text": "En notación de intervalo:"
                 },
                 {
-                    "type": "body",
-                    "text": "(-@, -2)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-@, -2)"
                 },
                 {
                     "type": "body",
@@ -78,7 +74,7 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["-@", "@", "2", "-2"],
+                    "list": ["-\\infty", "\\infty", "2", "-2"]
                 }
             ]
         },
@@ -105,7 +101,7 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["-@", "-3", "3", "@"]
+                    "list": ["-\\infty", "-3", "3", "\\infty"]
                 }
             ]
         },
@@ -116,19 +112,16 @@
                     "text": "Verdadero o falso"
                 },
                 {
-                    "type": "body",
-                    "text": "2(x - 1) > 4",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "2(x - 1) > 4"
                 },
                 {
-                    "type": "body",
-                    "text": "2x - 2 > 4",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "2x - 2 > 4"
                 },
                 {
-                    "type": "body",
-                    "text": "x > 3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x > 3"
                 },
                 {
                     "type": "body",
@@ -151,14 +144,12 @@
                     "text": "¿Qué notación hace la relación verdadera?"
                 },
                 {
-                    "type": "body",
-                    "text": "-9x < 81",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-9x < 81"
                 },
                 {
-                    "type": "body",
-                    "text": "x > -9",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x > -9"
                 },
                 {
                     "type": "rect_number",
@@ -184,9 +175,8 @@
                     "text": "¿Qué notación hace la relación verdadera?"
                 },
                 {
-                    "type": "body",
-                    "text": "-x > -2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-x > -2"
                 },
                 {
                     "type": "rect_number",
@@ -195,7 +185,7 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["(-2, @)", "(@, 2)", "{x|x>2}", "{x|x>-2}"]
+                    "list": ["(-2, \\infty)", "(\\infty, 2)", "{x|x>2}", "{x|x>-2}"]
                 }
             ]
         },
@@ -210,9 +200,8 @@
                     "text": "¿Qué notación hace la relación verdadera?"
                 },
                 {
-                    "type": "body",
-                    "text": "4x +7 < 15",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "4x +7 < 15"
                 },
                 {
                     "type": "rect_number",
@@ -221,7 +210,7 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["(-2, @)", "(2, @)", "{x|x<2}", "{x|x>-2}"]
+                    "list": ["(-2, \\infty)", "(2, \\infty)", "{x|x<2}", "{x|x>-2}"]
                 }
             ]
         },
@@ -236,9 +225,8 @@
                     "text": "¿Qué notación hace la relación verdadera?"
                 },
                 {
-                    "type": "body",
-                    "text": "4x +7 > 3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "4x +7 > 3"
                 },
                 {
                     "type": "rect_number",
@@ -248,7 +236,7 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["(-1, @)", "(1, @)", "{x|x<1}", "{x|x>=-1}"]
+                    "list": ["(-1, \\infty)", "(1, \\infty)", "{x|x<1}", "{x|x>=-1}"]
                 }
             ]
         },
@@ -263,9 +251,8 @@
                     "text": "¿Qué notación hace la relación verdadera?"
                 },
                 {
-                    "type": "body",
-                    "text": "4(x + 1) + 2 < 6x",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "4(x + 1) + 2 < 6x"
                 },
                 {
                     "type": "rect_number",
@@ -275,7 +262,7 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["(-3, @)", "(@, 3)", "{x|x<0}", "{x|x>3}"]
+                    "list": ["(-3, \\infty)", "(\\infty, 3)", "{x|x<0}", "{x|x>3}"]
                 }
             ]
         },
@@ -290,9 +277,8 @@
                     "text": "¿Qué notación hace la relación verdadera?"
                 },
                 {
-                    "type": "body",
-                    "text": "3x - 4 > 5x - 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "3x - 4 > 5x - 2"
                 },
                 {
                     "type": "rect_number",
@@ -302,7 +288,7 @@
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["(1, @)", "(@, 1)", "{x|x<1}", "{x|x>-1}"]
+                    "list": ["(1, \\infty)", "(\\infty, 1)", "{x|x<1}", "{x|x>-1}"]
                 }
             ]
         }
