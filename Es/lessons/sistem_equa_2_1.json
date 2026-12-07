@@ -8,12 +8,8 @@
                     "text": "¿Cuándo un sistema de ecuaciones no tiene solución?"
                 },
                 {
-                    "type": "title",
-                    "text": "Parte 1. Sistema de ecuaciones",
-                },
-                {
                     "type": "body",
-                    "text": "Un sistema de ecuaciones lineales representa dos (o más) rectas. Como:",
+                    "text": "Un sistema de ecuaciones lineales representa dos (o más) rectas. Como:"
                 },
                 {
                     "type": "linear_system",
@@ -25,31 +21,24 @@
                     "text": "Cada ecuación podemos expresarlos en la forma de la recta:"
                 },
                 {
-                    "type": "body",
-                    "text": "y = mx + b",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = mx + b"
                 },
                 {
                     "type": "body",
                     "text": "Donde \"m\" es la pendiente y b es el punto donde cruza en el eje vertical."
                 },
                 {
-                    "type": "title",
-                    "text": "Parte 2. Transformamos a ecuación de la recta",
+                    "type": "body",
+                    "text": "De 1: "
                 },
                 {
-                    "type": "body",
-                    "text": "De 1: ",
+                    "type": "equation_latex",
+                    "equation": "6x - 3y = 3"
                 },
                 {
-                    "type": "body",
-                    "text": "6x - 3y = 3",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "y = 2x - 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = 2x - 1"
                 },
                 {
                     "type": "body",
@@ -63,6 +52,7 @@
                         "Una recta con pendiente 2 que corta el eje Y en -1",
                         "Una recta con pendiente -1 que corta el eje Y en 2"
                     ],
+                    "isMathText": false,
                     "isColumnExercise": true
                 }
             ]
@@ -70,26 +60,25 @@
         {
             "blocks": [
                 {
-                    "type": "body",
-                    "text": "Transformando la ecuación 1 y 2:"
+                    "type": "linear_system",
+                    "equationOne": "6x - 3y = 3   ...1",
+                    "equationTwo": "2x - y = 4   ...2"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "y = 2x - 1   ...1"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "y = 2x - 4   ...2"
                 },
                 {
                     "type": "body",
-                    "text": "y = 2x - 1   ...1",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "y = 2x - 4   ...2",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "Ambas rectas tiene la misma pendiente mx."
+                    "text": "Ambas rectas tiene la misma pendiente \"mx\"."
                 },
                 {
                     "type": "title",
-                    "text": "Parte 3. ¿Qué significa que tengan la misma pendiente?"
+                    "text": "¿Qué significa que tengan la misma pendiente?"
                 },
                 {
                     "type": "body",
@@ -100,9 +89,8 @@
                     "text": "Matemáticamente decimos:"
                 },
                 {
-                    "type": "body",
-                    "text": "(x, y) = N",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x, y) = \\varnothing"
                 },
                 {
                     "type": "body",
@@ -133,36 +121,32 @@
                     "text": "Despejando \"y\" de 1:"
                 },
                 {
-                    "type": "body",
-                    "text": "y = -2x + 3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = -2x + 3"
                 },
                 {
                     "type": "body",
                     "text": "Sustituyendo en 2:"
                 },
                 {
-                    "type": "body",
-                    "text": "5x + 3(-2x + 3) = 10",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "5x + 3(-2x + 3) = 10"
                 },
                 {
                     "type": "body",
                     "text": "Obteniendo x:"
                 },
                 {
-                    "type": "body",
-                    "text": "x = -1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x = -1"
                 },
                 {
                     "type": "body",
                     "text": "Sustituyendo x = -1 en 1 o 2"
                 },
                 {
-                    "type": "body",
-                    "text": "y = 5",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = 5"
                 },
                 {
                     "type": "body",
@@ -170,7 +154,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "...(x, y) = "
+                    "text": "\\therefore (x, y) = "
                 }
             ]
         },
@@ -187,7 +171,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "Despejando la variable \"y\" de 1:",
+                    "text": "Despejando la variable \"y\" de 1:"
                 },
                 {
                     "type": "input_exercise",
@@ -211,9 +195,8 @@
                     "text": "Despejando la variable \"y\" de 1:"
                 },
                 {
-                    "type": "body",
-                    "text": "y = -3x + 7",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = -3x + 7"
                 },
                 {
                     "type": "body",
@@ -227,7 +210,7 @@
                     "type": "button_exercise",
                     "list": [
                         "5x - 2(-3x + 7) = 8",
-                        "5(-3x + 7) - 2y = 8",
+                        "5(-3x + 7) - 2y = 8"
                     ],
                     "isColumnExercise": true
                 }
@@ -249,18 +232,16 @@
                     "text": "Despejando la variable \"y\" de 1:"
                 },
                 {
-                    "type": "body",
-                    "text": "y = -3x + 7",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = -3x + 7"
                 },
                 {
                     "type": "body",
                     "text": "Sustituyendo en 2:"
                 },
                 {
-                    "type": "body",
-                    "text": "5x - 2(-3x + 7) = 8",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "5x - 2(-3x + 7) = 8"
                 },
                 {
                     "type": "body",
@@ -284,36 +265,32 @@
                     "equationTwo": "5x - 2y = 8   ...2"
                 },
                 {
-                    "type": "body",
-                    "text": "5x - 2(-3x + 7) = 8",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "5x - 2(-3x + 7) = 8"
                 },
                 {
                     "type": "body",
                     "text": "Obteniendo x:"
                 },
                 {
-                    "type": "body",
-                    "text": "x = 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x = 2"
                 },
                 {
                     "type": "body",
                     "text": "Obteniendo y:"
                 },
                 {
-                    "type": "body",
-                    "text": "3(2) + y = 7",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "3(2) + y = 7"
                 },
                 {
-                    "type": "body",
-                    "text": "y = 1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = 1"
                 },
                 {
                     "type": "input_exercise",
-                    "text": "...(x, y) = "
+                    "text": "\\varnothing (x, y) = "
                 }
             ]
         },
@@ -333,46 +310,41 @@
                     "text": "Despejando \"y\" de 2:"
                 },
                 {
-                    "type": "body",
-                    "text": "2x - y = 4",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "2x - y = 4"
                 },
                 {
-                    "type": "body",
-                    "text": "y = 2x - 4",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "y = 2x - 4"
                 },
                 {
                     "type": "body",
                     "text": "Sustituyendo en 1:"
                 },
                 {
-                    "type": "body",
-                    "text": "6x - 3(2x - 4) = 3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "6x - 3(2x - 4) = 3"
                 },
                 {
                     "type": "body",
                     "text": "Obteniendo x:"
                 },
                 {
-                    "type": "body",
-                    "text": "6x - 6x + 12 = 3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "6x - 6x + 12 = 3"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "12 = 3"
                 },
                 {
                     "type": "body",
-                    "text": "12 = 3",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "...(x, y) = N",
-                    "isMathText": true
+                    "text": "\\therfore (x, y) =\\varnothing "
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["verdadero", "falso"]
+                    "list": ["verdadero", "falso"],
+                    "isMathText": false
                 }
             ]
         }
@@ -388,15 +360,11 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "(-1,5)" ] }
-            ]
+            "listRes": [ "(-1,5)" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "-3x+7" ] }
-            ]
+            "listRes": [ "-3x+7" ]
         },
         {
             "type": "button_exercise",
@@ -404,15 +372,11 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "2" ] }
-            ]
+            "listRes": [ "2" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "(2,1)" ] }
-            ]
+            "listRes": [ "(2,1)" ]
         },
         {
             "type": "button_exercise",
