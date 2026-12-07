@@ -9,32 +9,31 @@
                 },
                 {
                     "type": "body",
-                    "text": "2.4 + x <= 2.2x",
+                    "text": "2.4 + x \\leq 2.2x"
+                },
+                {
+                    "type": "body",
+                    "text": "10\\times (2.4 + x \\leq 2.2x)",
                     "isMathText": true
                 },
                 {
                     "type": "body",
-                    "text": "10 * (2.4 + x <= 2.2x)",
+                    "text": "24 + 10x \\leq 22x",
                     "isMathText": true
                 },
                 {
                     "type": "body",
-                    "text": "24 + 10x <= 22x",
+                    "text": "-12x \\leq -24",
                     "isMathText": true
                 },
                 {
                     "type": "body",
-                    "text": "-12x <= -24",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "x >= 2",
+                    "text": "x \\geq 2",
                     "isMathText": true
                 },
                 {
                     "type": "input_exercise",
-                    "text": "...{x | "
+                    "text": "\\therefore :"
                 }
             ]
         },
@@ -45,23 +44,21 @@
                     "text": "Completa la notación de conjunto."
                 },
                 {
-                    "type": "body",
-                    "text": "4x - 5 <= 7",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "4x - 5 <= 7"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "4x \\leq 12"
                 },
                 {
                     "type": "body",
-                    "text": "4x <= 12",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "x <= 3",
+                    "text": "x \\leq 3",
                     "isMathText": true
                 },
                 {
                     "type": "input_exercise",
-                    "text": "...{x | "
+                    "text": "\\therefore :"
                 }
             ]
         },
@@ -72,29 +69,24 @@
                     "text": "Representa en la recta la relación."
                 },
                 {
-                    "type": "body",
-                    "text": "4x - 5 <= 7",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "4x - 5 \\leq 7"
                 },
                 {
-                    "type": "body",
-                    "text": "4x <= 12",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "4x \\leq 12"
                 },
                 {
-                    "type": "body",
-                    "text": "x <= 3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x \\leq 3"
                 },
                 {
-                    "type": "body",
-                    "text": "{ x | x <= 3 }",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "{ x\\mid x \\leq 3 }"
                 },
                 {
-                    "type": "body",
-                    "text": "(-@, 3]",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-\\infty, 3]"
                 },
                 {
                     "type": "body",
@@ -113,29 +105,24 @@
                     "text": "Representa en la recta la relación."
                 },
                 {
-                    "type": "body",
-                    "text": "-2x + 3 > 5",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-2x + 3 > 5"
                 },
                 {
-                    "type": "body",
-                    "text": "-2x > 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-2x > 2"
                 },
                 {
-                    "type": "body",
-                    "text": "x < -1",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x < -1"
                 },
                 {
-                    "type": "body",
-                    "text": "{ x | x < -1 }",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "{ x\\mid x < -1 }"
                 },
                 {
-                    "type": "body",
-                    "text": "(-@, -1)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-infty, -1)"
                 },
                 {
                     "type": "body",
@@ -155,29 +142,24 @@
                     "text": "Representa en la recta la relación."
                 },
                 {
-                    "type": "body",
-                    "text": "3x + 4 > -5",
-                    "isMathText": true
+                    "type": "equation",
+                    "equation": "3x + 4 > -5"
                 },
                 {
-                    "type": "body",
-                    "text": "3x > -9",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "3x > -9"
                 },
                 {
-                    "type": "body",
-                    "text": "x > -3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x > -3"
                 },
                 {
-                    "type": "body",
-                    "text": "{ x | x > -3 }",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "{ x\\mid x > -3 }"
                 },
                 {
-                    "type": "body",
-                    "text": "(-3, @)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(-3, \\infty)"
                 },
                 {
                     "type": "body",
@@ -198,29 +180,24 @@
                     "text": "Representa en la recta la relación."
                 },
                 {
-                    "type": "body",
-                    "text": "-3x - 7 <= 2",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "-3x - 7 \\leq 2"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "3x \\leq 9"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "x \\leq 3"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "{ x \\mid x \\leq 3 }"
                 },
                 {
                     "type": "body",
-                    "text": "3x <= 9",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "x <= 3",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "{ x | x <= 3 }",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "(-@, 3]",
-                    "isMathText": true
+                    "text": "(-\\infty, 3]"
                 },
                 {
                     "type": "body",
@@ -240,9 +217,8 @@
                     "text": "Representa en la recta la relación."
                 },
                 {
-                    "type": "body",
-                    "text": "2x - 1 < x + 3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "2x - 1 < x + 3"
                 },
                 {
                     "type": "body",
@@ -254,6 +230,12 @@
                     "isFill": false
                 }
             ]
+        }
+    ],
+    "results": [
+        {
+            "type": "user_input",
+            "listRes": [ "x<-2", "-2>x" ]
         }
     ]
 }
