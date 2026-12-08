@@ -12,23 +12,39 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(a + b)^2 = a^2 + 2ab + b^2"
+                            "text": "(a + b)^{2} = a^{2} + 2ab + b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "Elevar un binomio al cuadrado es:"
+                            "text": "Elevar un binomio al cuadrado es:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- El cuadrado del primer término."
+                            "text": "- El cuadrado del primer término.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el doble del producto de los términos."
+                            "text": "a^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el cuadrado del segundo término."
+                            "text": "- Más el doble del producto de los términos.",
+                            "isMathText": false
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "+ 2ab"
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "- Más el cuadrado del segundo término.",
+                            "isMathText": false
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "b^{2}"
                         }
                     ]
                 },
@@ -37,13 +53,13 @@
                     "text": "Desarrolla aplicando la fórmula"
                 },
                 {
-                    "type": "body",
-                    "text": "(x + y)^2 = ",
+                    "type": "equation_latex",
+                    "equation": "(x + y)^{2} = ",
                     "isMathText": true
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["x^2 + y^2", "x^2 + 2xy + y^2"]
+                    "list": ["x^{2} + y^{2}", "x^{2} + 2xy + y^{2}"]
                 }
             ]
         },
@@ -54,23 +70,39 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(a + b)^2 = a^2 + 2ab + b^2"
+                            "text": "(a + b)^{2} = a^{2} + 2ab + b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "Elevar un binomio al cuadrado es:"
+                            "text": "Elevar un binomio al cuadrado es:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- El cuadrado del primer término."
+                            "text": "- El cuadrado del primer término.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el doble del producto de los términos."
+                            "text": "a^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el cuadrado del segundo término."
+                            "text": "- Más el doble del producto de los términos.",
+                            "isMathText": false
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "+ 2ab"
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "- Más el cuadrado del segundo término.",
+                            "isMathText": false
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "b^{2}"
                         }
                     ]
                 },
@@ -79,9 +111,8 @@
                     "text": "Arrastra para formar el cuadrado del binomio."
                 },
                 {
-                    "type": "body",
-                    "text": "(m + n)^2 = ",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(m + n)^{2} = "
                 },
                 {
                     "type": "card_drag_dynamic",
@@ -97,23 +128,39 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(a + b)^2 = a^2 + 2ab + b^2"
+                            "text": "(a + b)^{2} = a^{2} + 2ab + b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "Elevar un binomio al cuadrado es:"
+                            "text": "Elevar un binomio al cuadrado es:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- El cuadrado del primer término."
+                            "text": "- El cuadrado del primer término.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el doble del producto de los términos."
+                            "text": "a^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el cuadrado del segundo término."
+                            "text": "- Más el doble del producto de los términos.",
+                            "isMathText": false
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "+ 2ab"
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "- Más el cuadrado del segundo término.",
+                            "isMathText": false
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "b^{2}"
                         }
                     ]
                 },
@@ -123,7 +170,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "(a + 2)^2 = ",
+                    "text": "(a + 2)^{2} = ",
                     "isMathText": true
                 },
                 {
@@ -140,23 +187,39 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(a + b)^2 = a^2 + 2ab + b^2"
+                            "text": "(a + b)^{2} = a^{2} + 2ab + b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "Elevar un binomio al cuadrado es:"
+                            "text": "Elevar un binomio al cuadrado es:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- El cuadrado del primer término."
+                            "text": "- El cuadrado del primer término.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el doble del producto de los términos."
+                            "text": "a^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el cuadrado del segundo término."
+                            "text": "- Más el doble del producto de los términos.",
+                            "isMathText": false
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "+ 2ab"
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "- Más el cuadrado del segundo término.",
+                            "isMathText": false
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "b^{2}"
                         }
                     ]
                 },
@@ -166,7 +229,7 @@
                 },
                 {
                     "type": "card_dynamic",
-                    "list": ["(x + 3)^2 = ", "+ 9", "x", "x^2", "6", "+", ]
+                    "list": ["(x + 3)^2 = ", "+ 9", "x", "x^2", "6", "+" ]
                 }
             ]
         },
@@ -178,8 +241,8 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "(2a + 5)^2 = "
-                },
+                    "text": "(2a + 5)^{2} = "
+                }
             ]
         },
         {
@@ -225,11 +288,11 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(a - b)^2 = a^2 - 2ab + b^2"
+                            "text": "(a - b)^{2} = a^{2} - 2ab + b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "(a - b)^2 = "
+                            "text": "(a - b)^{2} = "
                         },
                         {
                             "type": "large_example",
@@ -237,15 +300,16 @@
                         },
                         {
                             "type": "large_example",
-                            "text": "a^2 - ab - ab + b^2"
+                            "text": "a^{2} - ab - ab + b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "a^2 - 2ab + b^2"
+                            "text": "a^{2} - 2ab + b^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- El cuadrado del primero, menos el doble del producto de los términos, más el cuadrado del segundo término."
+                            "text": "- El cuadrado del primero, menos el doble del producto de los términos, más el cuadrado del segundo término.",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -255,8 +319,8 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "(3x - 4)^2 = "
-                },
+                    "text": "(3x - 4)^{2} = "
+                }
             ]
         },
         {
@@ -267,7 +331,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "(3x - 4)^2 = ",
+                    "text": "(3x - 4)^{2} = ",
                     "isMathText": true
                 },
                 {
@@ -285,7 +349,7 @@
                 },
                 {
                     "type": "body",
-                    "text": "(5x^2 - y)^2 = ",
+                    "text": "(5x^2 - y)^{2} = ",
                     "isMathText": true
                 },
                 {
@@ -303,8 +367,8 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "(x^4 + 2y^3)^2 = "
-                },
+                    "text": "(x^4 + 2y^3)^{2} = "
+                }
             ]
         }
     ],
@@ -333,9 +397,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "4a^2+20a+25" ] }
-            ]
+            "listRes": [ "4a^2+20a+25" ]
         },
         {
             "type": "button_exercise",
@@ -343,9 +405,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "9x^2-24x+16" ] }
-            ]
+            "listRes": [ "9x^2-24x+16" ]
         },
         {
             "type": "card_drag_dynamic",
@@ -361,9 +421,7 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                {"id": 0, "res": [ "x^8+4x^4y^3+4y^6" ] }
-            ]
+            "listRes": [ "x^8+4x^4y^3+4y^6" ]
         }
     ]
 }
