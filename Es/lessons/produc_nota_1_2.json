@@ -12,19 +12,21 @@
                         },
                         {
                             "type": "short_example",
-                            "text": "= 3(x^2 - 10x + 25)"
+                            "text": "= 3(x^{2} - 10x + 25)"
                         },
                         {
                             "type": "short_example",
-                            "text": "= 3x^2 - 30x + 75"
+                            "text": "= 3x^{2} - 30x + 75"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Primero se aplica la fórmula del cuadrado de un binomio."
+                            "text": "- Primero se aplica la fórmula del cuadrado de un binomio.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Luego se multiplica cada término por 3."
+                            "text": "- Luego se multiplica cada término por 3.",
+                            "isMathText":false
                         }
                     ]
                 },
@@ -33,13 +35,13 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "4(x + y)^2 = ",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "4(x + y)^{2} = "
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["4x^2+8xy+4y^2", "4x^2-8y^2", "16x^2-12x+9", "4x^2-9"]
+                    "isColumnExercise": true, 
+                    "list": ["4x^{2}+8xy+4y^{2}", "4x^{2}-8y^{2}", "16x^{2}-12x+9", "4x^{2}-9"]
                 }
             ]
         },
@@ -54,19 +56,21 @@
                         },
                         {
                             "type": "short_example",
-                            "text": "= 3(x^2 - 10x + 25)"
+                            "text": "= 3(x^{2} - 10x + 25)"
                         },
                         {
                             "type": "short_example",
-                            "text": "= 3x^2 - 30x + 75"
+                            "text": "= 3x^{2} - 30x + 75"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Primero se aplica la fórmula del cuadrado de un binomio."
+                            "text": "- Primero se aplica la fórmula del cuadrado de un binomio.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Luego se multiplica cada término por 3."
+                            "text": "- Luego se multiplica cada término por 3.",
+                            "isMathText":false
                         }
                     ]
                 },
@@ -75,9 +79,8 @@
                     "text": "Arrastra para contestar."
                 },
                 {
-                    "type": "body",
-                    "text": "2(x - 5)^2 = ",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "2(x - 5)^{2} = "
                 },
                 {
                     "type": "card_drag_dynamic",
@@ -97,19 +100,21 @@
                         },
                         {
                             "type": "short_example",
-                            "text": "= 3(x^2 - 10x + 25)"
+                            "text": "= 3(x^{2} - 10x + 25)"
                         },
                         {
                             "type": "short_example",
-                            "text": "= 3x^2 - 30x + 75"
+                            "text": "= 3x^{2} - 30x + 75"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Primero se aplica la fórmula del cuadrado de un binomio."
+                            "text": "- Primero se aplica la fórmula del cuadrado de un binomio.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Luego se multiplica cada término por 3."
+                            "text": "- Luego se multiplica cada término por 3.",
+                            "isMathText":false
                         }
                     ]
                 },
@@ -118,9 +123,8 @@
                     "text": "Arrastra para contestar."
                 },
                 {
-                    "type": "body",
-                    "text": "x^2(x - x^2)^2 = ",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "x^2(x - x^2)^2 = "
                 },
                 {
                     "type": "card_drag_dynamic",
@@ -137,7 +141,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "-3(x + 2y)^2 = "
+                    "text": "-3(x + 2y)^{2} = "
                 }
             ]
         },
@@ -148,13 +152,8 @@
                     "text": "Desarrolla correctamente."
                 },
                 {
-                    "type": "body",
-                    "text": "(a + b)^2 + (a - b)^2",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "(a + b)^2 + (a - b)^2= "
                 }
             ]
         },
@@ -165,13 +164,8 @@
                     "text": "Desarrolla correctamente."
                 },
                 {
-                    "type": "body",
-                    "text": "(2x + 3y)^2 + (2x - 3y)^2",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "(2x + 3y)^{2} + (2x - 3y)^{2} = "
                 }
             ]
         },
@@ -182,13 +176,8 @@
                     "text": "Desarrolla correctamente."
                 },
                 {
-                    "type": "body",
-                    "text": "(m + n)^2 - 2(m - n)^2",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "(m + n)^{2} - 2(m - n)^{2}="
                 }
             ]
         },
@@ -199,13 +188,8 @@
                     "text": "Desarrolla correctamente."
                 },
                 {
-                    "type": "body",
-                    "text": "4[(p + q)^2 - (p - q)^2]",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "4[(p + q)^{2} - (p - q)^{2}] ="
                 }
             ]
         }
@@ -229,33 +213,23 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "-3x^2-12xy-12y^2" ] }
-            ]
+            "listRes": [ "-3x^{2}-12xy-12y^{2}" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "2a^2+2b^2" ] }
-            ]
+            "listRes": [ "2a^{2}+2b^{2}" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "8x^2+18y^2" ] }
-            ]
+            "listRes": [ "8x^{2}+18y^{2}" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "-m^2+6mn-n^2" ] }
-            ]
+            "listRes": [ "-m^{2}+6mn-n^{2}" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "8pq" ] }
-            ]
+            "listRes": [ "8pq" ]
         }
     ]
 }
