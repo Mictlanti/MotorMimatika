@@ -11,13 +11,17 @@
                     "type": "card_example",
                     "content": [
                         {
+                            "type": "short_example",
+                            "text" : "a^{m}\\div a^{n} = a^{m - n}"
+                        },
+                        {
                             "type": "large_exponent",
-                            "base": ["a", " / a", "= a"],
-                            "power": ["m", "n", "m - n"]
+                            "text" : "a^{m}\\div a^{n} = a^{m - n}"
                         },
                         {
                             "type": "large_example",
-                            "text": "Cuando tenemos dos exponentes con la misma base, el exponente resultante es la resta de los exponentes de los factores dados."
+                            "text": "Cuando tenemos dos exponentes con la misma base, el exponente resultante es la resta de los exponentes de los factores dados.",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -49,13 +53,17 @@
                     "type": "card_example",
                     "content": [
                         {
+                            "type": "short_example",
+                            "text" : "a^{m}\\div a^{n} = a^{m - n}"
+                        },
+                        {
                             "type": "large_exponent",
-                            "base": ["a", " / a", "= a"],
-                            "power": ["m", "n", "m - n"]
+                            "text" : "a^{m}\\div a^{n} = a^{m - n}"
                         },
                         {
                             "type": "large_example",
-                            "text": "Cuando tenemos dos exponentes con la misma base, el exponente resultante es la resta de los exponentes de los factores dados."
+                            "text": "Cuando tenemos dos exponentes con la misma base, el exponente resultante es la resta de los exponentes de los factores dados.",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -79,13 +87,17 @@
                             "text": "Exponente cero"
                         },
                         {
-                            "type": "large_exponent",
-                            "base": ["a", "= 1"],
-                            "power": ["0", ""]
+                            "type": "short_example",
+                            "text": "a^{0} = 1"
                         },
                         {
                             "type": "large_example",
-                            "text": "Todo número elevado a la potencia cero será uno."
+                            "text": "a^{0} = 1"
+                        },
+                        {
+                            "type": "large_example",
+                            "text": "Todo número elevado a la potencia cero será uno.",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -94,13 +106,12 @@
                     "text": "Simplifica la siguiente expresión."
                 },
                 {
-                    "type": "large_exponent",
-                    "base": ["10", "="],
-                    "power": ["0", ""]
+                    "type": "equation_latex",
+                    "equation": "10^{0} ="
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["10", "0", "1", "ninguna"]
+                    "list": ["10", "0", "1", "\\varnothing"]
                 }
             ]
         },
@@ -111,13 +122,29 @@
                     "text": "Simplifica la siguiente expresión."
                 },
                 {
-                    "type": "large_exponent",
-                    "base": ["(x", ")x ="],
-                    "power": ["0", ""]
+                    "type": "equation_latex",
+                    "equation": "(x^{0})x ="
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["1", "x", "0", "ninguna"]
+                    "list": ["1", "x", "0", "\\varnothing"]
+                }
+            ]
+        },
+        {
+            "blocks": [
+                {
+                    "type": "body",
+                    "text": "Simplifica la siguiente expresión."
+                },
+
+                {
+                    "type": "equation_latex",
+                    "equation": "s^{0}\\times s^{3} ="
+                },
+                {
+                    "type": "button_exercise",
+                    "list": ["1", "x", "0", "\\varnothing"]
                 }
             ]
         },
@@ -128,26 +155,8 @@
                     "text": "Simplifica la siguiente expresión."
                 },
                 {
-                    "type": "large_exponent",
-                    "base": ["s", "* s", " ="],
-                    "power": ["0", "3", ""]
-                },
-                {
-                    "type": "button_exercise",
-                    "list": ["1", "x", "0", "ninguna"]
-                }
-            ]
-        },
-        {
-            "blocks": [
-                {
-                    "type": "body",
-                    "text": "Simplifica la siguiente expresión."
-                },
-                {
-                    "type": "large_exponent",
-                    "base": ["4m", "n", " / mn"],
-                    "power": ["5", "-3", "-3"]
+                    "type": "equation_latex",
+                    "equation": "4m^{5}n^{-3}\\div mn^{-3}"
                 },
                 {
                     "type": "input_exercise",
@@ -162,9 +171,8 @@
                     "text": "Simplifica la siguiente expresión."
                 },
                 {
-                    "type": "large_exponent",
-                    "base": ["(x * x ^3 * x", ") / x"],
-                    "power": ["-2", ""]
+                    "type": "equation_latex",
+                    "equation": "(x\\times x^{3}\\times x^{-2})\\div x"
                 },
                 {
                     "type": "input_exercise",
@@ -180,7 +188,7 @@
                 },
                 {
                     "type": "input_exercise",
-                    "text": "(xy * 2xy^2) / x^2y = "
+                    "text": "(xy\\times 2xy^{2})\\div x^{2}y = "
                 }
             ]
         }
@@ -218,21 +226,15 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "4m^4" ] }
-            ]
+            "listRes": [ "4m^4" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "x" ] }
-            ]
+            "listRes": [ "x" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "2y^2" ] }
-            ]
+            "listRes": [ "2y^2" ]
         }
     ]
 }
