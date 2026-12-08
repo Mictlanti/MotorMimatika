@@ -12,40 +12,44 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(ax+b)(cx+d) = acx^2+(ad+bc)x+bd",
-                            "fontSize": 15
+                            "text": "(ax+b)(cx+d) = acx^{2}+(ad+bc)x+bd"
                         },
                         {
                             "type": "large_example",
-                            "text": "Cuadrado del término común, más la suma de productos cruzados, más producto de las constantes."
+                            "text": "Cuadrado del término común, más la suma de productos cruzados, más producto de las constantes.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "Paso a paso:"
+                            "text": "Paso a paso:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Producto de los primeros términos."
+                            "text": "- Producto de los primeros términos.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "a * c * x^2 = acx^2"
+                            "text": "a\\times c\\times x^{2} = acx^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplica cruzado y suma:"
+                            "text": "- Multiplica cruzado y suma:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "a * d * x + b * c * x = (ad + bc)x"
+                            "text": "a\\times d\\times x+b\\times c\\times x = (ad + bc)x"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplica los términos constantes"
+                            "text": "- Multiplica los términos constantes",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "b * d = bd"
+                            "text": "b\\times d = bd"
                         }
                     ]
                 },
@@ -54,19 +58,16 @@
                     "text": "Ejemplo."
                 },
                 {
-                    "type": "body",
-                    "text": "(2x + 1)(x + 3)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(2x + 1)(x + 3)"
                 },
                 {
-                    "type": "body",
-                    "text": "= 2*1*x^2 + (2*3 + 1*1)x + 1 * 3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "= 2\\times 1\\times x^{2} + (2\\times 3 + 1\\times 1)x + 1\\times 3"
                 },
                 {
-                    "type": "body",
-                    "text": "= 2x^2 + 6x + 3",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "= 2x^{2} + 6x + 3"
                 }
             ]
         },
@@ -77,40 +78,44 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(ax+b)(cx+d) = acx^2+(ad+bc)x+bd",
-                            "fontSize": 15
+                            "text": "(ax+b)(cx+d) = acx^{2}+(ad+bc)x+bd"
                         },
                         {
                             "type": "large_example",
-                            "text": "Cuadrado del término común, más la suma de productos cruzados, más producto de las constantes."
+                            "text": "Cuadrado del término común, más la suma de productos cruzados, más producto de las constantes.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "Paso a paso:"
+                            "text": "Paso a paso:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Producto de los primeros términos."
+                            "text": "- Producto de los primeros términos.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "a * c * x^2 = acx^2"
+                            "text": "a\\times c\\times x^{2} = acx^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplica cruzado y suma:"
+                            "text": "- Multiplica cruzado y suma:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "a * d * x + b * c * x = (ad + bc)x"
+                            "text": "a\\times d\\times x+b\\times c\\times x = (ad + bc)x"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplica los términos constantes"
+                            "text": "- Multiplica los términos constantes",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "b * d = bd"
+                            "text": "b\\times d = bd"
                         }
                     ]
                 },
@@ -119,8 +124,8 @@
                     "text": "Ordena verticalmente los pasos para resolver:"
                 },
                 {
-                    "type": "body",
-                    "text": "(2x + 5)(3x - 3) =",
+                    "type": "equation_latex",
+                    "equation": "(2x + 5)(3x - 3) =",
                     "isMathText": true
                 },
                 {
@@ -137,40 +142,44 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(ax+b)(cx+d) = acx^2+(ad+bc)x+bd",
-                            "fontSize": 15
+                            "text": "(ax+b)(cx+d) = acx^{2}+(ad+bc)x+bd"
                         },
                         {
                             "type": "large_example",
-                            "text": "Cuadrado del término común, más la suma de productos cruzados, más producto de las constantes."
+                            "text": "Cuadrado del término común, más la suma de productos cruzados, más producto de las constantes.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "Paso a paso:"
+                            "text": "Paso a paso:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Producto de los primeros términos."
+                            "text": "- Producto de los primeros términos.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "a * c * x^2 = acx^2"
+                            "text": "a\\times c\\times x^{2} = acx^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplica cruzado y suma:"
+                            "text": "- Multiplica cruzado y suma:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "a * d * x + b * c * x = (ad + bc)x"
+                            "text": "a\\times d\\times x+b\\times c\\times x = (ad + bc)x"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplica los términos constantes"
+                            "text": "- Multiplica los términos constantes",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "b * d = bd"
+                            "text": "b\\times d = bd"
                         }
                     ]
                 },
@@ -197,40 +206,44 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(ax+b)(cx+d) = acx^2+(ad+bc)x+bd",
-                            "fontSize": 15
+                            "text": "(ax+b)(cx+d) = acx^{2}+(ad+bc)x+bd"
                         },
                         {
                             "type": "large_example",
-                            "text": "Cuadrado del término común, más la suma de productos cruzados, más producto de las constantes."
+                            "text": "Cuadrado del término común, más la suma de productos cruzados, más producto de las constantes.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "Paso a paso:"
+                            "text": "Paso a paso:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Producto de los primeros términos."
+                            "text": "- Producto de los primeros términos.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "a * c * x^2 = acx^2"
+                            "text": "a\\times c\\times x^{2} = acx^{2}"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplica cruzado y suma:"
+                            "text": "- Multiplica cruzado y suma:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "a * d * x + b * c * x = (ad + bc)x"
+                            "text": "a\\times d\\times x+b\\times c\\times x = (ad + bc)x"
                         },
                         {
                             "type": "large_example",
-                            "text": "- Multiplica los términos constantes"
+                            "text": "- Multiplica los términos constantes",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "b * d = bd"
+                            "text": "b\\times d = bd"
                         }
                     ]
                 },
@@ -239,9 +252,8 @@
                     "text": "Ordena la respuesta:"
                 },
                 {
-                    "type": "body",
-                    "text": "(3x + 1)(3x - 5) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(3x + 1)(3x - 5) ="
                 },
                 {
                     "type": "card_drag_dynamic",
@@ -257,13 +269,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "(-x + 8)(3x + 2)",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "(-x + 8)(3x + 2) ="
                 }
             ]
         },
@@ -274,13 +281,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "(2x + 3)(3x + 5)",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "(2x + 3)(3x + 5) ="
                 }
             ]
         },
@@ -291,13 +293,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "(-x + 2)(3x - 4)",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "(-x + 2)(3x - 4) ="
                 }
             ]
         }
@@ -327,21 +324,15 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "-3x^2-22x+16" ] }
-            ]
+            "listRes": [ "-3x^2-22x+16" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "6x^2+19x+15" ] }
-            ]
+            "listRes": [ "6x^2+19x+15" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "-3x^2+10x-8" ] }
-            ]
+            "listRes": [ "-3x^2+10x-8" ]
         }
     ]
 }
