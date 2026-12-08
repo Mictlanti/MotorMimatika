@@ -12,23 +12,27 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(x+a)(x+b) = x^2+(a+b)x+ab"
+                            "text": "(x+a)(x+b) = x^{2}+(a+b)x+ab"
                         },
                         {
                             "type": "short_example",
-                            "text": "Multiplicar dos binomios con la misma variable (x) y diferentes números da como resultado:"
+                            "text": "Multiplicar dos binomios con la misma variable (x) y diferentes números da como resultado:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- El cuadrado del primero término."
+                            "text": "- El cuadrado del primero término.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más la suma de los números por x."
+                            "text": "- Más la suma de los números por x.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el producto de los números"
+                            "text": "- Más el producto de los números",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -37,19 +41,16 @@
                     "text": "Ejemplo."
                 },
                 {
-                    "type": "body",
-                    "text": "(x + 2)(x + 4)",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x + 2)(x + 4)"
+                },
+                {
+                    "type": "equation_latex",
+                    "equation": "= x^{2} + (2 + 4)x + 4\\times 2"
                 },
                 {
                     "type": "body",
-                    "text": "= x^2 + (2 + 4)x + 4 * 2",
-                    "isMathText": true
-                },
-                {
-                    "type": "body",
-                    "text": "= x^2 + 6x + 8",
-                    "isMathText": true
+                    "text": "= x^{2} + 6x + 8"
                 }
             ]
         },
@@ -60,23 +61,27 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(x+a)(x+b) = x^2+(a+b)x+ab"
+                            "text": "(x+a)(x+b) = x^{2}+(a+b)x+ab"
                         },
                         {
                             "type": "short_example",
-                            "text": "Multiplicar dos binomios con la misma variable (x) y diferentes números da como resultado:"
+                            "text": "Multiplicar dos binomios con la misma variable (x) y diferentes números da como resultado:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- El cuadrado del primero término."
+                            "text": "- El cuadrado del primero término.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más la suma de los números por x."
+                            "text": "- Más la suma de los números por x.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el producto de los números"
+                            "text": "- Más el producto de los números",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -85,13 +90,12 @@
                     "text": "Desarrolla aplicando la fórmula."
                 },
                 {
-                    "type": "body",
-                    "text": "(x + 3)(x + 2) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x + 3)(x + 2) ="
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["x^2 - 6x - 5", "x^2 + 5x + 6"]
+                    "list": ["x^{2} - 6x - 5", "x^{2} + 5x + 6"]
                 }
             ]
         },
@@ -102,23 +106,27 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(x+a)(x+b) = x^2+(a+b)x+ab"
+                            "text": "(x+a)(x+b) = x^{2}+(a+b)x+ab"
                         },
                         {
                             "type": "short_example",
-                            "text": "Multiplicar dos binomios con la misma variable (x) y diferentes números da como resultado:"
+                            "text": "Multiplicar dos binomios con la misma variable (x) y diferentes números da como resultado:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- El cuadrado del primero término."
+                            "text": "- El cuadrado del primero término.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más la suma de los números por x."
+                            "text": "- Más la suma de los números por x.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el producto de los números"
+                            "text": "- Más el producto de los números",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -127,13 +135,12 @@
                     "text": "Desarrolla aplicando la fórmula."
                 },
                 {
-                    "type": "body",
-                    "text": "(x - 2)(x - 1) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x - 2)(x - 1) ="
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["x^2 - 3x + 2", "x^2 - x + 2"]
+                    "list": ["x^{2} - 3x + 2", "x^{2} - x + 2"]
                 }
             ]
         },
@@ -144,23 +151,27 @@
                     "content": [
                         {
                             "type": "short_example",
-                            "text": "(x+a)(x+b) = x^2+(a+b)x+ab"
+                            "text": "(x+a)(x+b) = x^{2}+(a+b)x+ab"
                         },
                         {
                             "type": "short_example",
-                            "text": "Multiplicar dos binomios con la misma variable (x) y diferentes números da como resultado:"
+                            "text": "Multiplicar dos binomios con la misma variable (x) y diferentes números da como resultado:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- El cuadrado del primero término."
+                            "text": "- El cuadrado del primero término.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más la suma de los números por x."
+                            "text": "- Más la suma de los números por x.",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
-                            "text": "- Más el producto de los números"
+                            "text": "- Más el producto de los números",
+                            "isMathText": false
                         }
                     ]
                 },
@@ -169,13 +180,12 @@
                     "text": "Desarrolla aplicando la fórmula."
                 },
                 {
-                    "type": "body",
-                    "text": "(x + 3)(x + 5) =",
-                    "isMathText": true
+                    "type": "equation_latex",
+                    "equation": "(x + 3)(x + 5) ="
                 },
                 {
                     "type": "button_exercise",
-                    "list": ["x^2 - 5x + 3", "x^2 + 8x + 15"]
+                    "list": ["x^{2} - 5x + 3", "x^{2} + 8x + 15"]
                 }
             ]
         },
@@ -186,13 +196,8 @@
                     "text": "Arrastra las cartas para contestar."
                 },
                 {
-                    "type": "body",
-                    "text": "(x + 3y)(x - 2y)",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "(x + 3y)(x - 2y)="
                 }
             ]
         },
@@ -203,13 +208,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "(x + a)(x - a)",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "(x + a)(x - a)="
                 }
             ]
         },
@@ -220,13 +220,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "(x + 3)(x + 5) + (x - 1)^2",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "(x + 3)(x + 5) + (x - 1)^{2}"
                 }
             ]
         },
@@ -237,13 +232,8 @@
                     "text": "Contesta correctamente"
                 },
                 {
-                    "type": "body",
-                    "text": "(x + 6)(x - 6) - (x + 9)(x - 4) = ",
-                    "isMathText": true
-                },
-                {
                     "type": "input_exercise",
-                    "text": "= "
+                    "text": "(x + 6)(x - 6) - (x + 9)(x - 4) ="
                 }
             ]
         }
@@ -263,27 +253,19 @@
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "x^2+y-6y^2" ] }
-            ]
+            "listRes": [ "x^{2}+y-6y^{2}" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "x^2-a^2" ] }
-            ]
+            "listRes": [ "x^{2}-a^{2}" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "2x^2+6x+16", "2(x^2+3x+8)" ] }
-            ]
+            "listRes": [ "2x^{2}+6x+16", "2(x^{2}+3x+8)" ]
         },
         {
             "type": "user_input",
-            "listRes": [
-                { "id": 0, "res": [ "-5x" ] }
-            ]
+            "listRes": [ "-5x" ]
         }
     ]
 }
