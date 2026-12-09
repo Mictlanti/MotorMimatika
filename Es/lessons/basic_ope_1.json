@@ -117,7 +117,8 @@
                         {
                             "type": "large_example",
                             "isMathText": false,
-                            "text": "Resta los coeficientes y mantén la misma letra:"
+                            "text": "Resta los coeficientes y mantén la misma letra:",
+                            "isMathText": false
                         },
                         {
                             "type": "large_example",
